@@ -65,7 +65,7 @@ Phần sau thì quá tải. Trong một câu có năm tên riêng: *Acoustic Sta
 - **Nhận dạng giọng nói (Bảng 3):** WER trung bình tốt nhất (13.76%), nhưng chỉ dẫn đầu ở một trong năm tập test.
 - **Nhận diện người nói (Bảng 5):** EER tốt nhất (3.639%), nhưng minDCF đứng thứ hai (0.518, trong khi Wav2vec2-Large-Vi đạt 0.504).
 
-Thân bài nói rõ những điều này, abstract thì không. Viết *best average WER* sẽ chính xác hơn.
+Số liệu này có đủ trong thân bài, nhưng abstract không nhắc tới. Viết *best average WER* sẽ chính xác hơn.
 
 <span class="mau">Mẫu</span> Pretrained on [amount] of [data], our model [result] on [number] tasks: [task 1], [task 2], and [task 3].
 { .dongmau }
