@@ -1,0 +1,77 @@
+site_name: Cách viết abstract và introduction qua bốn paper
+site_description: Phân tích từng câu abstract và introduction của bốn paper về tiếng nói và ngôn ngữ.
+site_url: https://tuandung222.github.io/abstract-intro-case-studies/
+repo_url: https://github.com/tuandung222/abstract-intro-case-studies
+repo_name: abstract-intro-case-studies
+copyright: 'Phần phân tích: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Các paper gốc thuộc về tác giả của từng bài.'
+
+theme:
+  name: material
+  language: vi
+  font:
+    text: Noto Sans
+    code: Noto Sans Mono
+  icon:
+    logo: material/text-box-search-outline
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-night, name: Chuyển sang nền tối}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle: {icon: material/weather-sunny, name: Chuyển sang nền sáng}
+
+watch: [snippets]
+
+extra_javascript: [javascripts/ban-goc.js]
+extra_css: [stylesheets/extra.css]
+
+plugins:
+  - search:
+      lang: [vi, en]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.snippets:
+      base_path:
+        - !relative $config_dir/snippets
+      check_paths: true
+
+validation:
+  links: {anchors: warn, not_found: warn}
+
+nav:
+  - Trang chủ: index.md
+  - Bốn paper:
+      - Streaming ITN: papers/streaming-itn.md
+      - Text Refinement: papers/text-refinement.md
+      - ViP-VL: papers/vip-vl.md
+      - EDWARD-NMT: papers/edward-nmt.md
+  - Tổng hợp:
+      - Tám đặc điểm chung: dac-diem.md
+      - So sánh bốn abstract: so-sanh-abstract.md
+      - So sánh bốn introduction: so-sanh-introduction.md
+      - Hai cách viết một lập luận: viet-lai.md
+      - Điểm cần tránh: diem-can-tranh.md
+  - Luyện viết:
+      - Khung viết: khung-viet.md
+      - Mẫu câu và từ vựng: mau-cau.md
+      - Bài tập: bai-tap.md
+  - Nguồn: nguon.md
