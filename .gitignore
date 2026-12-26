@@ -3,3 +3,6 @@ site/
 .cache/
 __pycache__/
 .DS_Store
+
+thi-nghiem/du-lieu.json
+thi-nghiem/__pycache__/

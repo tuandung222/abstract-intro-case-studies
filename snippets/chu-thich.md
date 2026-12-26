@@ -33,3 +33,10 @@
 *[NAS]: Neural Architecture Search, để máy tự tìm cấu trúc model
 *[FST]: finite-state transducer, một dạng luật biến đổi chữ do người viết
 *[LLM]: large language model, model ngôn ngữ lớn
+*[benchmark]: bộ đề chung để so các phương pháp với nhau
+*[ablation]: bỏ từng phần của phương pháp rồi đo lại
+*[cascade]: model nhỏ làm trước, chỉ gọi model lớn khi model nhỏ chưa chắc
+*[cascades]: model nhỏ làm trước, chỉ gọi model lớn khi model nhỏ chưa chắc
+*[Naive Bayes]: bộ phân loại đơn giản, đếm xem mỗi từ hay xuất hiện ở loại nào
+*[held-out]: phần dữ liệu để riêng, không dùng để huấn luyện
+*[seed]: con số khởi đầu cho phần ngẫu nhiên; đổi seed thì kết quả thay đổi một chút

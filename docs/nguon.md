@@ -20,9 +20,27 @@ Hai bài Interspeech có mục riêng ghi rằng công cụ AI được dùng đ
 | Abstract trích nguyên văn | tác giả của từng paper. Phần tô vàng được thêm vào |
 | Introduction hiện ra khi bấm nút | tác giả của từng paper, arXiv phục vụ trực tiếp |
 | Lời phân tích, bảng, biểu đồ, bài tập | repo này, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Câu gợi ý viết lại, các ví dụ giả định | repo này. *LiveMinutes, LeafNote, GradeOnce, MeetVi* không có thật, số liệu chỉ để minh họa |
+| Câu gợi ý viết lại, các ví dụ giả định | repo này. *LiveMinutes, LeafNote, GradeOnce, MeetVi, LawLink, RunDiff, HelmetCount* không có thật, số liệu chỉ để minh họa |
+| Đề tài mẫu *TitleFirst* | repo này. Thí nghiệm có thật, mã nguồn ở thư mục `thi-nghiem/`, chưa được phản biện |
 
 Phân tích ở đây là nhận định khi đọc, không phải ý kiến của các tác giả.
+
+## Các paper khác được nhắc tới { #paper-khac }
+
+Mục *Khung theo loại bài* và *Viết bài của bạn* có nhắc tới nhiều paper khác, ví dụ SQuAD, LoRA, CheckList. Repo **kể lại** abstract của các bài này bằng tiếng Việt và dẫn link tới bản gốc, không chép nguyên văn. Phần nhận xét dựa trên abstract, trừ khi có ghi khác. Công trình được trích trong bài mẫu có danh sách ở [Bản hoàn chỉnh](quy-trinh/ban-hoan-chinh.md#tham-khao).
+
+## Dữ liệu của đề tài mẫu { #du-lieu }
+
+Tên và abstract của 6 nghìn paper được lấy qua [API của arXiv](https://info.arxiv.org/help/api/index.html). Repo chỉ công bố mã nguồn và số liệu tổng hợp, không đăng lại các abstract đó. Chạy lại:
+
+```bash
+python3 thi-nghiem/lay_du_lieu.py
+python3 thi-nghiem/chay.py
+```
+
+Khoảng ngày đăng được ghi cố định trong mã nguồn, nên chạy lại sẽ ra gần đúng các con số trong bài. Có thể lệch một chút nếu sau đó có paper bị rút hoặc đổi ngành.
+
+Cảm ơn arXiv đã cho dùng dữ liệu mở. Repo này không do arXiv thực hiện hay bảo trợ.
 
 ## Cách đo
 

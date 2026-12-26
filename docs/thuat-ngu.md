@@ -16,6 +16,11 @@ Repo này dạy cách viết, nên bạn chỉ cần hiểu thuật ngữ ở m�
 | **related work** | phần nói về các công trình liên quan |
 | **reviewer** | người cùng ngành được hội nghị mời đọc và nhận xét bài |
 | **topic sentence** (câu chủ đề) | câu đầu đoạn, nêu ý chính của đoạn |
+| **claim** (khẳng định) | câu nói rằng một điều là đúng, cần có bằng chứng |
+| **benchmark** | bộ đề chung để so các phương pháp với nhau |
+| **ablation** | bỏ từng phần của phương pháp rồi đo lại, để biết phần nào có ích |
+| **caption** | chú thích của hình hoặc bảng |
+| **survey** | bài tổng quan, sắp xếp lại các công trình đã có |
 
 ## Thuật ngữ kỹ thuật gặp trong bốn bài
 
@@ -36,11 +41,25 @@ Repo này dạy cách viết, nên bạn chỉ cần hiểu thuật ngữ ở m�
 | **hallucination** | model viết ra nội dung trôi chảy nhưng sai so với đầu vào | Streaming ITN, Text Refinement |
 | **simultaneous translation (SiMT)** | dịch đồng thời: dịch khi người nói chưa nói hết câu | Streaming ITN, Text Refinement |
 | **wait-k** | quy tắc đơn giản của dịch đồng thời: luôn viết chậm hơn đầu vào *k* bước | Streaming ITN, Text Refinement |
-| **pretrained** | đã được huấn luyện trước trên lượng dữ liệu lớn | cả bốn bài |
+| **pretrained** | đã được huấn luyện trước trên lượng dữ liệu lớn | Streaming ITN, Text Refinement, ViP-VL |
 | **self-supervised learning (SSL)** | học từ dữ liệu không cần người gán đáp án | ViP-VL |
 | **Mixture-of-Experts (MoE)** | model có nhiều mạng con, mỗi token chỉ dùng vài mạng | EDWARD-NMT |
 | **WER** | tỉ lệ từ sai, càng **thấp** càng tốt. Sai 1 trong 5 từ là 20% | Streaming ITN, Text Refinement, ViP-VL |
 | **BLEU** | điểm so bản dịch với bản dịch mẫu, càng **cao** càng tốt | EDWARD-NMT |
+
+## Thuật ngữ trong đề tài mẫu TitleFirst { #titlefirst }
+
+| Từ | Hiểu ngắn gọn |
+|---|---|
+| **classifier** (bộ phân loại) | model chọn một loại trong vài loại cho sẵn, ở đây là chọn một trong sáu ngành |
+| **accuracy** (độ chính xác) | tỉ lệ đoán đúng. Đúng 80 trong 100 bài là 80% |
+| **confidence** (độ chắc chắn) | con số từ 0 tới 1 model tự đưa ra, cho biết nó tin vào câu trả lời tới đâu |
+| **threshold** (ngưỡng) | mốc để quyết định. Độ chắc chắn dưới ngưỡng thì đọc thêm abstract |
+| **held-out data** | phần dữ liệu để riêng, không dùng để huấn luyện |
+| **split** (lần chia) | một cách chia dữ liệu thành phần huấn luyện, phần chọn ngưỡng và phần kiểm tra |
+| **cascade** | xếp model nhỏ trước, model lớn sau; chỉ gọi model lớn khi model nhỏ chưa chắc |
+| **early exit** (thoát sớm) | mạng dừng tính toán giữa chừng khi đã đủ chắc chắn |
+| **Naive Bayes** | bộ phân loại đơn giản, đếm xem mỗi từ hay xuất hiện ở loại nào |
 
 ## Giảm tuyệt đối và giảm tương đối { #tuong-doi }
 

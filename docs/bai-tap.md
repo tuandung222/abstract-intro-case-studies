@@ -294,6 +294,8 @@ Chọn một đồ án môn học bạn đã làm. Không cần là nghiên cứ
 3. Tự sửa theo [bốn lượt](khung-viet.md#kiem-tra).
 4. Đưa cho một bạn khác nhóm đọc và hỏi ba câu: *bài này làm việc gì, cách cũ thiếu gì, cách mới khác ở đâu?*
 
+Nếu đó là đề tài bạn định nộp thật, hãy làm theo [mười một bước ở mục Viết bài của bạn](quy-trinh/index.md). Phần đó đi chậm hơn và có [phiếu làm việc](quy-trinh/phieu.md) để điền.
+
 ??? tip "Nếu đồ án chưa có số liệu so sánh"
     Đồ án môn học thường chỉ có kết quả của chính mình. Hãy thử một phép so đơn giản: làm cùng việc đó bằng tay, bằng công cụ miễn phí, hoặc bằng cách đơn giản nhất bạn nghĩ ra (ví dụ luôn đoán loại phổ biến nhất). Một phép so nhỏ mà thật vẫn hơn câu *our system works well*. **Không tự nghĩ ra con số.** Chưa đo thì để trống.
 

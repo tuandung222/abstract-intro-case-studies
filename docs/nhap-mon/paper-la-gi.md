@@ -66,6 +66,8 @@ Vì vậy abstract phải tự đầy đủ. Người đọc chưa xem hình nà
 3. Bài này làm gì khác?
 4. Kết quả tốt đến đâu?
 
+Một abstract thường dài khoảng 150 tới 260 từ, chừng 6 tới 12 câu. Con số này đếm trên [6 nghìn abstract gần đây](../quy-trinh/abstract.md#thuc-te) thuộc ngành khoa học máy tính.
+
 Đây là chỗ khác với "mở bài" trong bài văn. Mở bài dẫn dắt rồi giữ lại kết luận tới cuối. Abstract thì nói luôn kết quả, dù người đọc mới ở trang đầu tiên.
 
 ## Introduction để làm gì { #introduction }
@@ -84,7 +86,7 @@ Ví dụ thật từ bài [Streaming ITN](../papers/streaming-itn.md): việc n�
 
 ## Vài quy ước nên biết { #quy-uoc }
 
-**Trích dẫn (*citation*).** Khi nhắc tới kết quả của người khác, tác giả ghi nguồn ngay trong câu. Có hai kiểu hay gặp: số trong ngoặc vuông như [3], hoặc tên và năm như (Nguyen et al., 2023). *Et al.* nghĩa là "và những người khác".
+**Trích dẫn (*citation*).** Khi nhắc tới kết quả của người khác, tác giả ghi nguồn ngay trong câu. Có hai kiểu hay gặp: số trong ngoặc vuông như [3], hoặc tên và năm như (A et al., 2023), trong đó A là họ của tác giả đầu tiên. *Et al.* nghĩa là "và những người khác".
 
 **Model và huấn luyện.** *Model* là chương trình học cách làm một việc từ rất nhiều ví dụ, thay vì được viết sẵn từng luật. Cho nó xem ví dụ để học gọi là *huấn luyện* (training). Dùng nó với dữ liệu mới gọi là *chạy* (inference). Cả bốn paper ở đây đều nói về model.
 

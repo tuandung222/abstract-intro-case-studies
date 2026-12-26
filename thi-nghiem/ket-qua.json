@@ -1,0 +1,314 @@
+{
+ "chỉ tên": {
+  "trung bình": 68.08,
+  "độ lệch chuẩn": 1.42,
+  "nhỏ nhất": 66.0,
+  "lớn nhất": 70.5
+ },
+ "TitleFirst": {
+  "trung bình": 79.55,
+  "độ lệch chuẩn": 0.93,
+  "nhỏ nhất": 78.2,
+  "lớn nhất": 80.8
+ },
+ "đọc hết": {
+  "trung bình": 80.27,
+  "độ lệch chuẩn": 0.94,
+  "nhỏ nhất": 78.8,
+  "lớn nhất": 81.8
+ },
+ "mở ngẫu nhiên": {
+  "trung bình": 74.44,
+  "độ lệch chuẩn": 1.04,
+  "nhỏ nhất": 73.1,
+  "lớn nhất": 76.2
+ },
+ "% abstract được mở": {
+  "trung bình": 51.42,
+  "độ lệch chuẩn": 7.35,
+  "nhỏ nhất": 38.7,
+  "lớn nhất": 65.3
+ },
+ "từ mỗi paper, chỉ tên": {
+  "trung bình": 10.49,
+  "độ lệch chuẩn": 0.06,
+  "nhỏ nhất": 10.4,
+  "lớn nhất": 10.5
+ },
+ "từ mỗi paper, TitleFirst": {
+  "trung bình": 115.68,
+  "độ lệch chuẩn": 14.94,
+  "nhỏ nhất": 89.9,
+  "lớn nhất": 144.3
+ },
+ "từ mỗi paper, đọc hết": {
+  "trung bình": 215.31,
+  "độ lệch chuẩn": 0.8,
+  "nhỏ nhất": 213.9,
+  "lớn nhất": 216.5
+ },
+ "tên rõ: chỉ tên": {
+  "trung bình": 85.3,
+  "độ lệch chuẩn": 2.25,
+  "nhỏ nhất": 81.2,
+  "lớn nhất": 89.7
+ },
+ "tên rõ: đọc hết": {
+  "trung bình": 86.73,
+  "độ lệch chuẩn": 1.82,
+  "nhỏ nhất": 82.7,
+  "lớn nhất": 89.2
+ },
+ "tên chưa rõ: chỉ tên": {
+  "trung bình": 51.79,
+  "độ lệch chuẩn": 2.67,
+  "nhỏ nhất": 47.6,
+  "lớn nhất": 57.5
+ },
+ "tên chưa rõ: đọc hết": {
+  "trung bình": 74.34,
+  "độ lệch chuẩn": 1.22,
+  "nhỏ nhất": 72.7,
+  "lớn nhất": 76.6
+ },
+ "% mở, tên tối đa 7 từ": {
+  "trung bình": 72.13,
+  "độ lệch chuẩn": 8.36,
+  "nhỏ nhất": 55.6,
+  "lớn nhất": 86.9
+ },
+ "% mở, tên từ 13 từ": {
+  "trung bình": 44.06,
+  "độ lệch chuẩn": 7.8,
+  "nhỏ nhất": 29.1,
+  "lớn nhất": 55.9
+ },
+ "ngưỡng 0.5: đúng": {
+  "trung bình": 71.71,
+  "độ lệch chuẩn": 1.3,
+  "nhỏ nhất": 69.9,
+  "lớn nhất": 73.4
+ },
+ "ngưỡng 0.5: % mở": {
+  "trung bình": 9.22,
+  "độ lệch chuẩn": 1.6,
+  "nhỏ nhất": 7.0,
+  "lớn nhất": 11.3
+ },
+ "ngưỡng 0.6: đúng": {
+  "trung bình": 74.02,
+  "độ lệch chuẩn": 1.29,
+  "nhỏ nhất": 72.3,
+  "lớn nhất": 76.2
+ },
+ "ngưỡng 0.6: % mở": {
+  "trung bình": 17.5,
+  "độ lệch chuẩn": 2.72,
+  "nhỏ nhất": 14.0,
+  "lớn nhất": 21.6
+ },
+ "ngưỡng 0.7: đúng": {
+  "trung bình": 76.01,
+  "độ lệch chuẩn": 1.17,
+  "nhỏ nhất": 74.8,
+  "lớn nhất": 77.9
+ },
+ "ngưỡng 0.7: % mở": {
+  "trung bình": 26.07,
+  "độ lệch chuẩn": 3.8,
+  "nhỏ nhất": 21.2,
+  "lớn nhất": 31.9
+ },
+ "ngưỡng 0.8: đúng": {
+  "trung bình": 77.55,
+  "độ lệch chuẩn": 0.94,
+  "nhỏ nhất": 76.3,
+  "lớn nhất": 78.7
+ },
+ "ngưỡng 0.8: % mở": {
+  "trung bình": 34.44,
+  "độ lệch chuẩn": 4.4,
+  "nhỏ nhất": 30.4,
+  "lớn nhất": 40.8
+ },
+ "ngưỡng 0.9: đúng": {
+  "trung bình": 79.08,
+  "độ lệch chuẩn": 0.91,
+  "nhỏ nhất": 77.7,
+  "lớn nhất": 80.2
+ },
+ "ngưỡng 0.9: % mở": {
+  "trung bình": 45.48,
+  "độ lệch chuẩn": 4.52,
+  "nhỏ nhất": 39.8,
+  "lớn nhất": 52.3
+ },
+ "ngưỡng 0.95: đúng": {
+  "trung bình": 79.96,
+  "độ lệch chuẩn": 0.99,
+  "nhỏ nhất": 78.2,
+  "lớn nhất": 81.2
+ },
+ "ngưỡng 0.95: % mở": {
+  "trung bình": 54.06,
+  "độ lệch chuẩn": 4.49,
+  "nhỏ nhất": 49.2,
+  "lớn nhất": 60.1
+ },
+ "ngưỡng 0.99: đúng": {
+  "trung bình": 80.27,
+  "độ lệch chuẩn": 0.93,
+  "nhỏ nhất": 79.1,
+  "lớn nhất": 81.7
+ },
+ "ngưỡng 0.99: % mở": {
+  "trung bình": 68.1,
+  "độ lệch chuẩn": 3.74,
+  "nhỏ nhất": 63.8,
+  "lớn nhất": 73.5
+ },
+ "cs.CL: chỉ tên": {
+  "trung bình": 62.6,
+  "độ lệch chuẩn": 2.13,
+  "nhỏ nhất": 59.5,
+  "lớn nhất": 67.5
+ },
+ "cs.CL: TitleFirst": {
+  "trung bình": 77.3,
+  "độ lệch chuẩn": 2.0,
+  "nhỏ nhất": 73.0,
+  "lớn nhất": 80.0
+ },
+ "cs.CL: đọc hết": {
+  "trung bình": 77.9,
+  "độ lệch chuẩn": 1.97,
+  "nhỏ nhất": 74.5,
+  "lớn nhất": 81.0
+ },
+ "cs.CL: % mở": {
+  "trung bình": 58.65,
+  "độ lệch chuẩn": 8.05,
+  "nhỏ nhất": 47.0,
+  "lớn nhất": 72.5
+ },
+ "cs.CR: chỉ tên": {
+  "trung bình": 63.1,
+  "độ lệch chuẩn": 4.11,
+  "nhỏ nhất": 56.5,
+  "lớn nhất": 70.5
+ },
+ "cs.CR: TitleFirst": {
+  "trung bình": 73.9,
+  "độ lệch chuẩn": 3.9,
+  "nhỏ nhất": 68.0,
+  "lớn nhất": 82.5
+ },
+ "cs.CR: đọc hết": {
+  "trung bình": 76.15,
+  "độ lệch chuẩn": 2.71,
+  "nhỏ nhất": 70.5,
+  "lớn nhất": 81.5
+ },
+ "cs.CR: % mở": {
+  "trung bình": 55.0,
+  "độ lệch chuẩn": 7.21,
+  "nhỏ nhất": 45.0,
+  "lớn nhất": 69.0
+ },
+ "cs.CV: chỉ tên": {
+  "trung bình": 68.15,
+  "độ lệch chuẩn": 3.45,
+  "nhỏ nhất": 62.0,
+  "lớn nhất": 72.5
+ },
+ "cs.CV: TitleFirst": {
+  "trung bình": 78.15,
+  "độ lệch chuẩn": 2.99,
+  "nhỏ nhất": 73.0,
+  "lớn nhất": 83.0
+ },
+ "cs.CV: đọc hết": {
+  "trung bình": 76.95,
+  "độ lệch chuẩn": 3.1,
+  "nhỏ nhất": 71.0,
+  "lớn nhất": 81.5
+ },
+ "cs.CV: % mở": {
+  "trung bình": 51.2,
+  "độ lệch chuẩn": 8.78,
+  "nhỏ nhất": 37.5,
+  "lớn nhất": 69.5
+ },
+ "cs.LG: chỉ tên": {
+  "trung bình": 53.9,
+  "độ lệch chuẩn": 3.03,
+  "nhỏ nhất": 49.0,
+  "lớn nhất": 58.5
+ },
+ "cs.LG: TitleFirst": {
+  "trung bình": 69.1,
+  "độ lệch chuẩn": 2.91,
+  "nhỏ nhất": 64.0,
+  "lớn nhất": 72.5
+ },
+ "cs.LG: đọc hết": {
+  "trung bình": 70.55,
+  "độ lệch chuẩn": 2.19,
+  "nhỏ nhất": 65.5,
+  "lớn nhất": 72.5
+ },
+ "cs.LG: % mở": {
+  "trung bình": 66.55,
+  "độ lệch chuẩn": 7.57,
+  "nhỏ nhất": 53.0,
+  "lớn nhất": 78.5
+ },
+ "cs.RO: chỉ tên": {
+  "trung bình": 83.55,
+  "độ lệch chuẩn": 2.4,
+  "nhỏ nhất": 79.0,
+  "lớn nhất": 87.0
+ },
+ "cs.RO: TitleFirst": {
+  "trung bình": 91.25,
+  "độ lệch chuẩn": 1.3,
+  "nhỏ nhất": 89.0,
+  "lớn nhất": 94.0
+ },
+ "cs.RO: đọc hết": {
+  "trung bình": 91.55,
+  "độ lệch chuẩn": 1.5,
+  "nhỏ nhất": 89.5,
+  "lớn nhất": 93.5
+ },
+ "cs.RO: % mở": {
+  "trung bình": 35.55,
+  "độ lệch chuẩn": 9.18,
+  "nhỏ nhất": 17.5,
+  "lớn nhất": 51.5
+ },
+ "cs.SE: chỉ tên": {
+  "trung bình": 77.15,
+  "độ lệch chuẩn": 2.88,
+  "nhỏ nhất": 72.0,
+  "lớn nhất": 80.5
+ },
+ "cs.SE: TitleFirst": {
+  "trung bình": 87.6,
+  "độ lệch chuẩn": 2.27,
+  "nhỏ nhất": 83.5,
+  "lớn nhất": 90.0
+ },
+ "cs.SE: đọc hết": {
+  "trung bình": 88.5,
+  "độ lệch chuẩn": 1.72,
+  "nhỏ nhất": 86.0,
+  "lớn nhất": 90.5
+ },
+ "cs.SE: % mở": {
+  "trung bình": 41.55,
+  "độ lệch chuẩn": 6.07,
+  "nhỏ nhất": 32.0,
+  "lớn nhất": 51.0
+ }
+}

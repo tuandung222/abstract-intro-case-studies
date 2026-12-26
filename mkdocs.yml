@@ -1,5 +1,5 @@
-site_name: Học viết abstract và introduction qua bốn paper
-site_description: Hướng dẫn viết abstract và introduction cho người chưa từng viết paper, qua bốn paper thật.
+site_name: Học viết abstract và introduction
+site_description: Từ kết quả thí nghiệm tới abstract và introduction hoàn chỉnh, cho người chưa từng viết paper.
 site_url: https://tuandung222.github.io/abstract-intro-case-studies/
 repo_url: https://github.com/tuandung222/abstract-intro-case-studies
 repo_name: abstract-intro-case-studies
@@ -15,9 +15,11 @@ theme:
     logo: material/text-box-search-outline
   features:
     - navigation.tabs
+    - navigation.sections
     - navigation.top
     - navigation.footer
     - content.tooltips
+    - content.code.copy
     - search.highlight
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -72,16 +74,45 @@ nav:
       - Text Refinement: papers/text-refinement.md
       - ViP-VL: papers/vip-vl.md
       - EDWARD-NMT: papers/edward-nmt.md
-  - Tổng hợp:
-      - Tám đặc điểm chung: dac-diem.md
-      - So sánh bốn abstract: so-sanh-abstract.md
-      - So sánh bốn introduction: so-sanh-introduction.md
-      - Hai cách viết cùng một lập luận: viet-lai.md
-      - Điểm cần tránh: diem-can-tranh.md
+      - Tổng hợp:
+          - Tám đặc điểm chung: dac-diem.md
+          - So sánh bốn abstract: so-sanh-abstract.md
+          - So sánh bốn introduction: so-sanh-introduction.md
+          - Hai cách viết cùng một lập luận: viet-lai.md
+          - Điểm cần tránh: diem-can-tranh.md
   - Luyện viết:
       - Khung viết: khung-viet.md
       - Mẫu câu và từ vựng: mau-cau.md
       - Bài tập: bai-tap.md
+  - Viết bài của bạn:
+      - Bắt đầu ở đây: quy-trinh/index.md
+      - Đề tài mẫu: quy-trinh/de-tai-mau.md
+      - Chuẩn bị:
+          - 1. Chốt điều bài muốn nói: quy-trinh/thong-diep.md
+          - 2. Đọc và gom công trình trước: quy-trinh/cong-trinh-truoc.md
+          - 3. Nêu khoảng trống có căn cứ: quy-trinh/khoang-trong.md
+          - 4. Từ bảng kết quả tới khẳng định: quy-trinh/ket-qua.md
+      - Viết abstract:
+          - 5. Viết abstract: quy-trinh/abstract.md
+      - Viết introduction:
+          - 6. Lập dàn ý: quy-trinh/dan-y.md
+          - 7. Đoạn mở đầu: quy-trinh/mo-dau.md
+          - 8. Đoạn công trình trước: quy-trinh/doan-cong-trinh.md
+          - 9. Đoạn ý tưởng: quy-trinh/doan-y-tuong.md
+          - 10. Kết quả và đóng góp: quy-trinh/doan-ket-qua.md
+      - Hoàn thiện:
+          - 11. Sửa bài: quy-trinh/sua-bai.md
+          - Bản hoàn chỉnh: quy-trinh/ban-hoan-chinh.md
+          - Đề tài thứ hai: quy-trinh/de-tai-hai.md
+          - Phiếu làm việc: quy-trinh/phieu.md
+  - Khung theo loại bài:
+      - Chọn loại bài: loai-bai/index.md
+      - Bài toán mới: loai-bai/bai-toan-moi.md
+      - Bộ dữ liệu và benchmark: loai-bai/du-lieu.md
+      - Phân tích thực nghiệm: loai-bai/thuc-nghiem.md
+      - Công cụ và phần mềm: loai-bai/cong-cu.md
+      - Áp dụng vào nơi mới: loai-bai/noi-moi.md
+      - Làm cho rẻ hơn, nhanh hơn: loai-bai/hieu-qua.md
   - Tra cứu:
       - Tra thuật ngữ: thuat-ngu.md
       - Nguồn và bản quyền: nguon.md

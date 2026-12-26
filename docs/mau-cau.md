@@ -36,7 +36,7 @@ Các mẫu được viết lại từ cấu trúc câu trong bốn paper, không
 | **Prior work handles [problems] in isolation.**<br>Các công trình trước xử lý [các vấn đề] tách rời nhau. | Prior work handles proposals and confirmations in isolation. | [Refinement I2.1](papers/text-refinement.md#i2) |
 | **A natural alternative is to use [method] for [our task].**<br>Một hướng tự nhiên là dùng [phương pháp] cho [bài toán này]. | A natural alternative is to use an offline summarizer for live note-taking and run it every few minutes. | [Refinement I3.1](papers/text-refinement.md#i3) |
 
-**Lưu ý.** Khi nhắc tới một công trình cụ thể, để tên tác giả làm chủ ngữ và kèm trích dẫn: *Nguyen et al. (2024) extended ...* Viết như vậy gọn hơn *In the paper of Nguyen et al. (2024), the authors extended ...* Khi nhắc tới cả nhóm, đặt trích dẫn ở cuối: *Most tools use trigger phrases (Nguyen et al., 2024; Tran et al., 2025).* Tên và năm ở đây là ví dụ.
+**Lưu ý.** Khi nhắc tới một công trình cụ thể, để tên tác giả làm chủ ngữ và kèm trích dẫn: *A et al. (2024) extended ...* Viết như vậy gọn hơn *In the paper of A et al. (2024), the authors extended ...* Khi nhắc tới cả nhóm, đặt trích dẫn ở cuối: *Most tools use trigger phrases (A et al., 2024; B et al., 2025).* A, B và năm ở đây là ví dụ, bạn thay bằng tên thật.
 
 ## Nêu hạn chế { #han-che }
 

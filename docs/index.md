@@ -1,36 +1,46 @@
-# Học viết abstract và introduction qua bốn paper
+# Học viết abstract và introduction
 
-Trang web này dành cho sinh viên **chưa từng viết paper**, hoặc mới bắt đầu làm nghiên cứu và chưa biết đặt bút từ đâu. Bạn không cần có đề tài riêng, cũng không cần giỏi AI. Chỉ cần đọc được tiếng Anh ở mức cơ bản.
+Bạn đã có đề tài, đã chạy thí nghiệm, kết quả tốt. Bây giờ ngồi trước trang giấy trắng và không biết viết câu đầu tiên thế nào. Repo này dẫn bạn từ chỗ đó tới một **abstract** và **introduction** hoàn chỉnh, cho đề tài của chính bạn.
 
-**Abstract** là đoạn tóm tắt ở đầu paper. **Introduction** là phần giới thiệu ngay sau đó. Người đọc thường xem hai phần này trước, rồi mới quyết định có đọc tiếp hay không. Repo này lấy bốn paper thật, đọc từng câu, và trả lời ba câu hỏi:
+Repo dành cho sinh viên **chưa từng viết paper**. Bạn không cần giỏi AI, chỉ cần đọc được tiếng Anh ở mức cơ bản. Hai từ *abstract* (đoạn tóm tắt ở đầu paper) và *introduction* (phần giới thiệu ngay sau đó) được giải thích lại từ đầu ở [Nhập môn](nhap-mon/paper-la-gi.md).
 
-1. Câu này **làm nhiệm vụ gì** trong bài?
-2. Nó được viết **bằng cách nào**: thứ tự ý, ngữ pháp, từ được chọn?
-3. Bạn **làm theo ra sao** khi viết bài của mình?
+## Bạn đang ở đâu { #o-dau }
+
+| Bạn đang | Bắt đầu từ |
+|---|---|
+| chưa từng đọc hay viết paper | [Nhập môn](nhap-mon/paper-la-gi.md), đi theo lộ trình bên dưới |
+| đã đọc vài paper, chưa viết bao giờ | [Khung viết](khung-viet.md), rồi [Bài tập](bai-tap.md) với đề tài cho sẵn |
+| **đã có đề tài và kết quả, cần viết bài** | [**Viết bài của bạn**](quy-trinh/index.md), mười một bước |
+| biết cần viết gì nhưng đề tài không giống bài phương pháp thông thường | [Khung theo loại bài](loai-bai/index.md) |
+| đã có bản nháp, muốn sửa | [Sửa bài](quy-trinh/sua-bai.md) và [Điểm cần tránh](diem-can-tranh.md) |
 
 ## Học xong bạn làm được gì { #hoc-xong }
 
-- Nhìn một abstract và nói được mỗi câu đang làm gì.
-- Kẻ được bảng cho thấy đề tài của bạn khác các cách làm trước ở đâu.
-- Viết được một abstract khoảng bảy câu và một introduction bốn đoạn có lập luận rõ.
-- Tự tìm ra chỗ yếu trong bản nháp của mình và biết cách sửa.
+- Rút ra được **một câu** nói điều quan trọng nhất từ một bảng kết quả.
+- Nói được đề tài của mình khác công trình gần nhất ở đâu, và có căn cứ.
+- Biết câu nào mình được phép viết, câu nào nói quá bằng chứng.
+- Viết được một abstract và một introduction có lập luận, cho nhiều loại đề tài khác nhau.
+- Tự tìm ra chỗ yếu trong bản nháp và sửa.
 
-## Học theo thứ tự nào { #lo-trinh }
+## Lộ trình đầy đủ { #lo-trinh }
 
-**Bước 1. Nhập môn.** Đọc theo thứ tự, kể cả khi bạn thấy tiêu đề có vẻ quen.
+**Chặng 1. Hiểu abstract và introduction gồm những gì.** Đọc ba trang Nhập môn theo thứ tự: [Paper là gì](nhap-mon/paper-la-gi.md), [Lập luận của một paper](nhap-mon/lap-luan.md), [Viết câu và đoạn dễ theo dõi](nhap-mon/viet-cau.md). Trang thứ hai quan trọng nhất.
 
-1. [Paper là gì](nhap-mon/paper-la-gi.md): paper khác báo cáo đồ án ở đâu, ai đọc, gồm những phần nào.
-2. [Lập luận của một paper](nhap-mon/lap-luan.md): sáu ý ghép thành một abstract. **Trang này quan trọng nhất**, các trang sau đều dựa vào nó.
-3. [Viết câu và đoạn dễ theo dõi](nhap-mon/viet-cau.md): mười kỹ thuật, có câu trước và sau khi sửa.
+**Chặng 2. Xem người khác viết.** Đọc kỹ [Streaming ITN](papers/streaming-itn.md), bài có lập luận dễ theo nhất và được giảng chi tiết nhất. Ba bài còn lại có thể đọc sau, xem [bảng bên dưới](#bon-paper).
 
-**Bước 2. Đọc một paper thật kỹ.** Bắt đầu với [Streaming ITN](papers/streaming-itn.md). Bài này có lập luận dễ theo nhất và được giảng kỹ nhất.
+**Chặng 3. Tập viết với đề tài cho sẵn.** Mở [Khung viết](khung-viet.md), làm [Bài tập](bai-tap.md) từ bài 1 tới bài 6. Số liệu đã có, bạn chỉ lo phần viết.
 
-**Bước 3. Tập viết.** Mở [Khung viết](khung-viet.md), rồi làm [Bài tập](bai-tap.md) từ bài 1 tới bài 6. Đề tài và số liệu đã cho sẵn. Bài 3, 4 và 5 có dẫn tới một đoạn ở trang khác, bạn chỉ cần đọc đúng đoạn đó.
+**Chặng 4. Viết bài của bạn.** Đi theo [mười một bước](quy-trinh/index.md). Đây là phần dài nhất và cũng là mục đích của cả repo:
 
-**Bước 4. Đọc tiếp ba paper còn lại.** Mỗi bài có một cách viết riêng đáng học, xem bảng bên dưới. Sau đó đọc phần Tổng hợp để thấy cách viết nào lặp lại.
+1. **Quyết định nói gì** (bước 1 tới 4): thông điệp, công trình trước, khoảng trống, những điều được phép khẳng định.
+2. **Viết abstract** (bước 5).
+3. **Viết introduction** (bước 6 tới 10): dàn ý, rồi từng đoạn.
+4. **Sửa** (bước 11).
+
+Mỗi bước được làm mẫu trên [một đề tài thật](quy-trinh/de-tai-mau.md): thí nghiệm chạy thật, số liệu thật, kèm cả những bản nháp bị bỏ và lý do bỏ. Kết quả cuối cùng có ở [Bản hoàn chỉnh](quy-trinh/ban-hoan-chinh.md). [Đề tài thứ hai](quy-trinh/de-tai-hai.md) làm lại toàn bộ với một loại đề tài khác, để bạn thấy cái gì giữ nguyên, cái gì phải thay.
 
 !!! tip "Đang cần nộp bài gấp?"
-    Đọc [Lập luận của một paper](nhap-mon/lap-luan.md), làm theo [Khung viết](khung-viet.md), rồi soát bằng [Điểm cần tránh](diem-can-tranh.md). Khi thiếu câu chữ thì tra [Mẫu câu và từ vựng](mau-cau.md).
+    Làm [bước 1](quy-trinh/thong-diep.md) và [bước 4](quy-trinh/ket-qua.md) trước, dù gấp tới đâu. Sau đó chọn [khung theo loại bài](loai-bai/index.md), điền, rồi soát bằng [Sửa bài](quy-trinh/sua-bai.md). Khi thiếu câu chữ thì tra [Mẫu câu và từ vựng](mau-cau.md).
 
 ## Bốn paper { #bon-paper }
 
@@ -66,7 +76,7 @@ Bốn bài có một số tác giả chung, nên nhiều cách lập luận lặ
 
 **Biểu đồ độ dài câu.** Mỗi cột là một câu, số trên cột là số từ. <span class="key key-short"></span> câu ngắn, tới 12 từ. <span class="key key-mid"></span> câu vừa, 13-34 từ. <span class="key key-long"></span> câu dài, từ 35 từ. Nhìn biểu đồ, bạn biết ngay chỗ nào có thể khó đọc.
 
-**Con số.** Phần tiếng Việt viết số thập phân bằng dấu chấm, giống trong paper: *13.76%*. Số hàng nghìn viết bằng chữ: *17 nghìn giờ*.
+**Con số.** Phần tiếng Việt viết số thập phân bằng dấu chấm, giống trong paper: *13.76%*. Số hàng nghìn viết bằng chữ hoặc viết liền: *17 nghìn giờ*, *1200 ảnh*. Trong câu tiếng Anh thì viết theo kiểu tiếng Anh: *1,200 images*.
 
 **Nên vừa đọc vừa làm:** với mỗi câu, tự trả lời *câu này để làm gì?* trước khi đọc phần giảng.
 
@@ -75,6 +85,6 @@ Bốn bài có một số tác giả chung, nên nhiều cách lập luận lặ
 - Khi trang này nói một cách viết có tác dụng gì, đó là nhận xét rút ra khi đọc. Nhận xét này chưa được kiểm chứng bằng khảo sát, và các tác giả paper có thể nghĩ khác.
 - Viết theo cấu trúc này giúp bài rõ hơn. Nó không thay được ý tưởng và thí nghiệm, và không bảo đảm bài được nhận.
 - Mỗi ngành, mỗi hội nghị có thói quen riêng. Bốn bài ở đây thuộc lĩnh vực tiếng nói và ngôn ngữ. Khi viết cho nơi khác, hãy đọc thêm vài bài đã đăng ở đó.
-- *LiveMinutes, LeafNote, GradeOnce, MeetVi* là đề tài giả định, dùng để làm ví dụ.
+- *LiveMinutes, LeafNote, GradeOnce, MeetVi, LawLink, RunDiff, HelmetCount* là đề tài giả định, dùng để làm ví dụ. *TitleFirst* là đề tài mẫu có thí nghiệm thật, nhưng chưa được phản biện.
 
 Tên đầy đủ, tác giả và giấy phép của từng bài: [Nguồn và bản quyền](nguon.md).

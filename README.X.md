@@ -1,6 +1,6 @@
-# Học viết abstract và introduction qua bốn paper
+# Học viết abstract và introduction
 
-Dành cho sinh viên chưa từng viết paper. Repo đọc từng câu trong abstract và introduction của bốn paper thật: câu làm nhiệm vụ gì, viết bằng cách nào, và làm theo ra sao.
+Từ kết quả thí nghiệm tới một abstract và introduction hoàn chỉnh, dành cho sinh viên chưa từng viết paper. Repo gồm ba phần: đọc bốn paper thật từng câu một, tập viết với đề tài cho sẵn, rồi viết cho đề tài của chính bạn theo mười một bước, có một đề tài mẫu với thí nghiệm thật đi cùng.
 
 **Đọc bản web:** https://tuandung222.github.io/abstract-intro-case-studies/
 
@@ -39,6 +39,35 @@ Dành cho sinh viên chưa từng viết paper. Repo đọc từng câu trong ab
 | [Mẫu câu và từ vựng](docs/mau-cau.md) | Mẫu có nghĩa tiếng Việt và câu điền thử, lỗi tiếng Anh hay gặp |
 | [Bài tập](docs/bai-tap.md) | Tám bài, có sẵn đề tài, số liệu và lời giải |
 | [Tra thuật ngữ](docs/thuat-ngu.md) | Nghĩa ngắn gọn của các từ gặp trong bốn bài |
+
+## Viết bài của bạn
+
+| Bước | Làm xong bạn có |
+|---|---|
+| [Bắt đầu ở đây](docs/quy-trinh/index.md), [Đề tài mẫu](docs/quy-trinh/de-tai-mau.md) | Biết cần chuẩn bị gì, làm quen với thí nghiệm dùng làm mẫu |
+| [1. Chốt điều bài muốn nói](docs/quy-trinh/thong-diep.md) | Một câu thông điệp, và loại đóng góp của bài |
+| [2. Đọc và gom công trình trước](docs/quy-trinh/cong-trinh-truoc.md) | Bảng công trình liên quan, bài gần nhất |
+| [3. Nêu khoảng trống có căn cứ](docs/quy-trinh/khoang-trong.md) | Một hai câu nói rõ còn thiếu điều gì |
+| [4. Từ bảng kết quả tới khẳng định](docs/quy-trinh/ket-qua.md) | Danh sách những câu bạn được phép viết |
+| [5. Viết abstract](docs/quy-trinh/abstract.md) | Abstract hoàn chỉnh |
+| [6. Lập dàn ý introduction](docs/quy-trinh/dan-y.md) | Câu chủ đề của từng đoạn |
+| [7. Đoạn mở đầu](docs/quy-trinh/mo-dau.md), [8. Công trình trước](docs/quy-trinh/doan-cong-trinh.md), [9. Ý tưởng](docs/quy-trinh/doan-y-tuong.md), [10. Kết quả và đóng góp](docs/quy-trinh/doan-ket-qua.md) | Introduction, từng đoạn một |
+| [11. Sửa bài](docs/quy-trinh/sua-bai.md) | Bản gửi đi được |
+| [Bản hoàn chỉnh](docs/quy-trinh/ban-hoan-chinh.md), [Đề tài thứ hai](docs/quy-trinh/de-tai-hai.md) | Kết quả của đề tài mẫu, và cả quy trình làm lại với một loại đề tài khác |
+| [Phiếu làm việc](docs/quy-trinh/phieu.md) | Phiếu trống để điền |
+
+## Khung theo loại bài
+
+[Chọn loại bài](docs/loai-bai/index.md) · [Bài toán mới](docs/loai-bai/bai-toan-moi.md) · [Bộ dữ liệu và benchmark](docs/loai-bai/du-lieu.md) · [Phân tích thực nghiệm](docs/loai-bai/thuc-nghiem.md) · [Công cụ và phần mềm](docs/loai-bai/cong-cu.md) · [Áp dụng vào nơi mới](docs/loai-bai/noi-moi.md) · [Làm cho rẻ hơn, nhanh hơn](docs/loai-bai/hieu-qua.md)
+
+## Thí nghiệm của đề tài mẫu
+
+Mã nguồn ở [thi-nghiem](thi-nghiem/), chỉ dùng thư viện có sẵn của Python. Dữ liệu lấy qua API của arXiv, không đăng lại trong repo.
+
+```bash
+python3 thi-nghiem/lay_du_lieu.py
+python3 thi-nghiem/chay.py
+```
 
 ## Chạy trên máy
 

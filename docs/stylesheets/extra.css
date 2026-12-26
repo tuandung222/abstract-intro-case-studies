@@ -112,3 +112,11 @@
 .md-typeset .mau.ap { background: transparent; color: var(--rhythm-long); border: .05rem solid var(--rhythm-long); }
 [data-md-color-scheme="slate"] .md-typeset .mau.ap { color: var(--rhythm-long); }
 .md-typeset .task-list-item { margin: .2em 0; }
+
+/* Hình 1 của đề tài mẫu */
+.h-tf { fill: none; stroke: var(--rhythm-long); stroke-width: 2.5; }
+.h-ngau { stroke: var(--md-default-fg-color--light); stroke-width: 2; stroke-dasharray: 6 5; }
+.h-cham { fill: var(--rhythm-long); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.h-chon { fill: var(--rhythm-short); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.hinh-co svg { width: 100%; max-width: 560px; height: auto; }
+.hinh-co svg text { font-size: 13px; }

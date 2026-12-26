@@ -1,8 +1,10 @@
 # Khung viết
 
-Trang này dẫn bạn đi từ trang giấy trắng tới một bản nháp abstract và introduction. Khung được rút ra từ cấu trúc chung của bốn paper, có sửa những chỗ yếu đã nêu ở trang [Điểm cần tránh](diem-can-tranh.md).
+Trang này dẫn bạn đi từ trang giấy trắng tới một bản nháp abstract và introduction **đầu tiên**, bằng những câu có sẵn chỗ trống. Khung được rút ra từ cấu trúc chung của bốn paper, có sửa những chỗ yếu đã nêu ở trang [Điểm cần tránh](diem-can-tranh.md).
 
-**Khung hợp với** bài đề xuất cách làm mới cho một bài toán đã có vài hướng giải. Phần lớn đồ án và khóa luận kiểu *xây dựng hệ thống X* thuộc loại này. **Không hợp với** bài lý thuyết hoặc bài phân tích hiện tượng. Bài công bố model hoặc dữ liệu có [khung riêng](#khung-model) ở cuối trang.
+**Khung hợp với** bài đề xuất cách làm mới cho một bài toán đã có vài hướng giải. Phần lớn đồ án và khóa luận kiểu *xây dựng hệ thống X* thuộc loại này. Với các loại bài khác, hãy chọn khung ở mục [Khung theo loại bài](loai-bai/index.md).
+
+**Khi đã có đề tài và kết quả thật,** hãy đi theo [mười một bước](quy-trinh/index.md). Phần đó dạy cách quyết định bài nên nói gì, chọn con số nào, và viết ra sao khi đề tài không khớp hẳn với khung.
 
 Ví dụ xuyên suốt là *LiveMinutes*, công cụ ghi lại quyết định ngay trong lúc nhóm đang họp. **Tên và số liệu chỉ để minh họa.** Nếu chưa đọc [Lập luận của một paper](nhap-mon/lap-luan.md), bạn nên đọc trang đó trước.
 
@@ -250,7 +252,7 @@ Introduction kể lại cùng lập luận đó, có thêm ví dụ, giải thí
 **Cách viết.** Ba câu này là phần tối thiểu. Khi viết thật, câu 1 cần kèm trích dẫn, và bạn có thể thêm một câu kể một hai hệ thống tiêu biểu. Chú ý cách *depend on* ở câu 2 trở thành *This dependence* ở câu 3: người đọc biết chính xác điều gì gây ra hạn chế.
 
 ??? example "Đoạn 2 khi có trích dẫn (tên tác giả giả định)"
-    > Most live tools watch for trigger phrases such as “we agreed to” (Nguyen et al., 2024). Later versions let each team add its own phrases (Tran et al., 2025) or match phrases that sound alike (Le et al., 2025). They respond instantly but still depend on phrases that someone wrote by hand. This dependence makes them miss any decision worded in a new way.
+    > Most live tools watch for trigger phrases such as “we agreed to” (A et al., 2024). Later versions let each team add its own phrases (B et al., 2025) or match phrases that sound alike (C et al., 2025). They respond instantly but still depend on phrases that someone wrote by hand. This dependence makes them miss any decision worded in a new way.
 
     Bản này thêm một câu kể hai hướng cải tiến. Từ *still* cho biết các cải tiến đó chưa bỏ được nguyên nhân. Nhờ vậy câu kể công trình trước vẫn phục vụ lập luận, không thành danh sách.
 
@@ -412,4 +414,4 @@ Bản nháp dưới đây không có lỗi ngữ pháp, nhưng yếu. Hãy tự 
 
 ## Tiếp theo
 
-Trang [Mẫu câu và từ vựng](mau-cau.md) có thêm nhiều mẫu cho từng loại câu. Trang [Bài tập](bai-tap.md) cho sẵn hai đề tài để bạn luyện dùng khung này.
+Trang [Mẫu câu và từ vựng](mau-cau.md) có thêm nhiều mẫu cho từng loại câu. Trang [Bài tập](bai-tap.md) cho sẵn hai đề tài để bạn luyện dùng khung này. Luyện xong, bạn có thể viết cho đề tài của mình theo [mười một bước](quy-trinh/index.md).
