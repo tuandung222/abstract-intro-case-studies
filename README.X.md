@@ -1,6 +1,6 @@
 # Học viết abstract và introduction
 
-Từ kết quả thí nghiệm tới một abstract và introduction hoàn chỉnh, dành cho sinh viên chưa từng viết paper. Repo gồm ba phần: xem bốn paper thật được dựng lên từ kết quả ra sao và đọc từng câu, tập viết với đề tài cho sẵn, rồi viết cho đề tài của chính bạn theo mười một bước, có một đề tài mẫu với thí nghiệm thật đi cùng.
+Từ kết quả thí nghiệm tới một abstract và introduction hoàn chỉnh, dành cho sinh viên chưa từng viết paper. Repo gồm ba phần: đọc bốn paper thật từng câu một rồi dựng lại chúng từ bảng kết quả, tập viết với đề tài cho sẵn, rồi viết cho đề tài của chính bạn theo mười một bước, có một đề tài mẫu với thí nghiệm thật đi cùng.
 
 **Đọc bản web:** https://tuandung222.github.io/abstract-intro-case-studies/
 
@@ -14,17 +14,7 @@ Từ kết quả thí nghiệm tới một abstract và introduction hoàn chỉ
 
 ## Bốn paper
 
-**Từ kết quả tới bài viết.** Bốn tình huống giả tưởng dựa trên số liệu thật: giả sử trong tay chỉ có bảng kết quả, làm sao viết ra được bài như bản đã đăng?
-
-| Trang | Trong tay bạn có |
-|---|---|
-| [Bắt đầu ở đây](docs/tinh-huong/index.md) | Bảy câu hỏi dùng cho mọi đề tài, một ví dụ ngoài ngành, và điểm chung của bốn bài |
-| [1. Streaming ITN](docs/tinh-huong/streaming-itn.md) | Hệ thống hơn cách đang dùng, nhưng vẫn kém cách đọc hết câu |
-| [2. Text Refinement](docs/tinh-huong/text-refinement.md) | Kết quả rất tốt, nhưng bài trước đã lấp mất khoảng trống |
-| [3. ViP-VL](docs/tinh-huong/vip-vl.md) | Model tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra |
-| [4. EDWARD-NMT](docs/tinh-huong/edward-nmt.md) | Model cắt được thành bốn cỡ, có quá nhiều thứ để khoe |
-
-**Đọc kỹ từng câu.**
+**Đọc trước: từng câu.** Mỗi câu làm nhiệm vụ gì, dùng từ ngữ và ngữ pháp ra sao.
 
 | Paper | Nơi đăng | Học được gì về cách viết |
 |---|---|---|
@@ -32,6 +22,16 @@ Từ kết quả thí nghiệm tới một abstract và introduction hoàn chỉ
 | [Text Refinement](docs/papers/text-refinement.md) | EACL 2027 | Đặt tên cho bài toán, lấy đặc điểm của bài toán làm lý do cho lời giải |
 | [ViP-VL](docs/papers/vip-vl.md) | Interspeech 2026 | Nêu điều còn thiếu trong đúng ba câu |
 | [EDWARD-NMT](docs/papers/edward-nmt.md) | EMNLP 2026 Findings | Mỗi vấn đề một lời giải, theo đúng thứ tự |
+
+**Đọc sau: từ kết quả tới bài viết.** Bốn tình huống giả tưởng dựa trên số liệu thật: giả sử trong tay chỉ có bảng kết quả, làm sao viết ra được bài như bản đã đăng?
+
+| Trang | Trong tay bạn có |
+|---|---|
+| [Mở đầu](docs/tinh-huong/index.md) | Bảy câu hỏi dùng cho mọi đề tài, một ví dụ ngoài ngành, và điểm chung của bốn bài |
+| [1. Streaming ITN](docs/tinh-huong/streaming-itn.md) | Hệ thống hơn cách đang dùng, nhưng vẫn kém cách đọc hết câu |
+| [2. Text Refinement](docs/tinh-huong/text-refinement.md) | Kết quả rất tốt, nhưng bài trước đã lấp mất khoảng trống |
+| [3. ViP-VL](docs/tinh-huong/vip-vl.md) | Model tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra |
+| [4. EDWARD-NMT](docs/tinh-huong/edward-nmt.md) | Model cắt được thành bốn cỡ, có quá nhiều thứ để khoe |
 
 ## Tổng hợp
 

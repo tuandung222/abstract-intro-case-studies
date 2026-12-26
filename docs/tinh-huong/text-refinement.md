@@ -3,7 +3,9 @@
 !!! note "Đây là tình huống giả tưởng"
     Các con số lấy từ paper [Text Refinement](https://arxiv.org/abs/2612.05245). Chuyện *bạn vừa chạy xong thí nghiệm*, các lựa chọn và các bản nháp là do repo này dựng lại từ bản đã đăng, để luyện cách nghĩ. Nhóm tác giả có thể đã đi theo thứ tự khác.
 
-Nên đọc [tình huống 1](streaming-itn.md) trước, vì câu chuyện này nối tiếp nó.
+Câu chuyện này nối tiếp [tình huống 1](streaming-itn.md).
+
+**Nên đọc trước:** [Text Refinement, đọc kỹ từng câu](../papers/text-refinement.md). Trang đó giải thích bài toán từ đầu. Các ký hiệu như A2 (câu 2 của abstract) hay I3 (đoạn 3 của introduction) ở đây cũng lấy từ đó.
 
 ## Trong tay bạn có gì { #trong-tay }
 
@@ -175,4 +177,4 @@ Từ A5 thì khác. Đó là một câu 54 từ, chứa ba tên kỹ thuật ch�
 4. Liệt kê ba nghi ngờ dễ gặp nhất về kết quả của bạn. Nghi ngờ nào chưa có thí nghiệm trả lời?
 5. Ghi ra phép so bạn chưa làm. Đặt nó ở đâu trong bài?
 
-Tiếp theo: [tình huống 3, khi thứ bạn có là một model để mọi người dùng](vip-vl.md).
+Tiếp theo: đọc [ViP-VL từng câu một](../papers/vip-vl.md), rồi làm [tình huống 3, khi thứ bạn có là một model để mọi người dùng](vip-vl.md).

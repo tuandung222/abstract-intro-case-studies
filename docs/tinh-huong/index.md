@@ -10,18 +10,22 @@ Bốn trang ở đây thử dựng lại phần đó. Mỗi trang đặt bạn v
 
 ## Bốn tình huống { #bon-tinh-huong }
 
-| Trong tay bạn có | Khó ở chỗ | Đọc |
+| Trong tay bạn có | Khó ở chỗ | Tình huống |
 |---|---|---|
 | một hệ thống chạy trực tiếp, sai ít bằng nửa cách đang dùng, nhưng vẫn kém cách đọc hết câu | hơn người này, thua người kia, vậy khoe gì? | [**1. Streaming ITN**](streaming-itn.md) |
 | một model hơn hẳn mọi đối thủ, nhưng bài trước của chính bạn đã lấp mất khoảng trống | lấy lý do gì để viết thêm một bài? | [**2. Text Refinement**](text-refinement.md) |
 | một model tiếng Việt tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra | được nói *tốt nhất* tới đâu? | [**3. ViP-VL**](vip-vl.md) |
 | một model dịch cắt được thành bốn cỡ, có bốn thành phần, thành phần nào cũng muốn khoe | kể gì, bỏ gì? | [**4. EDWARD-NMT**](edward-nmt.md) |
 
-Đọc theo thứ tự. Tình huống 1 giảng kỹ nhất.
+**Cách học.** Với mỗi paper:
 
-**Cách học:** mỗi trang mở đầu bằng cuốn sổ kết quả và một câu *Thử trước khi đọc tiếp*. Hãy dừng ở đó mười phút và viết ra lựa chọn của bạn. Bỏ qua bước này thì phần sau đọc rất trôi, và cũng quên rất nhanh.
+1. Đọc trang *Đọc kỹ từng câu* trước, để hiểu bài toán và biết bản đã đăng viết gì. Bắt đầu với [Streaming ITN](../papers/streaming-itn.md).
+2. Gấp trang đó lại rồi mở tình huống. Trang mở đầu bằng cuốn sổ kết quả và một câu *Thử trước khi đọc tiếp*. Dừng ở đó mười phút và viết ra lựa chọn của bạn.
+3. Đọc tiếp và so hai bên.
 
-Muốn xem từng câu đã đăng được viết ra sao, từ ngữ và ngữ pháp thế nào, thì đọc các trang *Đọc kỹ từng câu* ở cùng menu.
+Ở bước 2, bạn đã biết bản đã đăng nói gì. Đừng cố nhớ lại câu chữ. Hãy tìm **lý do**: dòng nào trong sổ dẫn tới lựa chọn đó, dòng nào bị để lại, vì sao.
+
+Làm lần lượt từ tình huống 1, trang được giảng kỹ nhất.
 
 ## Bảy câu hỏi dùng cho cả bốn bài { #cau-hoi }
 

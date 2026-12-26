@@ -3,6 +3,8 @@
 !!! note "Đây là tình huống giả tưởng"
     Các con số lấy từ paper [Streaming ITN](https://arxiv.org/abs/2610.19492). Chuyện *bạn vừa chạy xong thí nghiệm*, các lựa chọn và các bản nháp là do repo này dựng lại từ bản đã đăng, để luyện cách nghĩ. Nhóm tác giả có thể đã đi theo thứ tự khác.
 
+**Nên đọc trước:** [Streaming ITN, đọc kỹ từng câu](../papers/streaming-itn.md). Trang đó giải thích bài toán từ đầu. Các ký hiệu như A2 (câu 2 của abstract) hay I3 (đoạn 3 của introduction) ở đây cũng lấy từ đó.
+
 ## Trong tay bạn có gì { #trong-tay }
 
 Bạn làm phụ đề trực tiếp. Máy nghe *one point two dollars* rồi viết đúng bốn từ đó, còn người xem muốn thấy *$1.20*. Việc đổi này gọi là **ITN**. Bạn lấy một model có sẵn, vốn phải đọc hết câu mới viết, rồi sửa để nó đổi được ngay khi người ta còn đang nói.
@@ -28,7 +30,7 @@ Và một trang ghi chú lộn xộn:
 <small>Nguồn: Bảng 1, 2, 3 và mục 4.2, 4.5, 4.7 của paper.</small>
 
 !!! question "Thử trước khi đọc tiếp"
-    Dành mười phút. Viết ra giấy: (1) một câu nói bài này có gì đáng đọc, (2) hai cách làm bạn sẽ đem ra so trong abstract, (3) dòng ghi chú nào bạn định bỏ. Sau đó so với phần dưới. Khác nhau không có nghĩa là bạn sai, miễn bạn nói được lý do.
+    Dành mười phút, đừng mở lại abstract. Viết ra giấy: (1) một câu nói bài này có gì đáng đọc, (2) trong bảng có ba cách làm khác, bạn chọn cách nào để so trong abstract và vì sao, (3) dòng ghi chú nào bạn định bỏ. Sau đó so với phần dưới. Khác nhau không có nghĩa là bạn sai, miễn bạn nói được lý do.
 
 ## Chọn điều đáng kể nhất { #tin-chinh }
 
@@ -214,4 +216,4 @@ Nếu bạn viết introduction mà không biết đoạn này để làm gì, t
 4. Tìm trong sổ một lần chạy hỏng mà bạn hiểu vì sao hỏng. Nó có chứng minh được phần nào của phương pháp không?
 5. Viết câu hỏi vào giữa mỗi hai câu của abstract. Chỗ nào không viết được câu hỏi là chỗ người đọc sẽ khựng lại.
 
-Tiếp theo: [tình huống 2, khi bài trước của chính bạn đã lấp mất khoảng trống cũ](text-refinement.md).
+Tiếp theo: đọc [Text Refinement từng câu một](../papers/text-refinement.md), rồi làm [tình huống 2, khi bài trước của chính bạn đã lấp mất khoảng trống cũ](text-refinement.md).

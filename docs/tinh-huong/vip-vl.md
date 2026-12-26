@@ -3,6 +3,8 @@
 !!! note "Đây là tình huống giả tưởng"
     Các con số lấy từ paper [ViP-VL](https://arxiv.org/abs/2606.10360). Chuyện *bạn vừa huấn luyện xong*, các lựa chọn và các bản nháp là do repo này dựng lại từ bản đã đăng, để luyện cách nghĩ. Nhóm tác giả có thể đã đi theo thứ tự khác.
 
+**Nên đọc trước:** [ViP-VL, đọc kỹ từng câu](../papers/vip-vl.md). Trang đó giải thích bài toán từ đầu. Các ký hiệu như A2 (câu 2 của abstract) hay I3 (đoạn 3 của introduction) ở đây cũng lấy từ đó.
+
 ## Trong tay bạn có gì { #trong-tay }
 
 Bạn vừa huấn luyện xong một model tiếng nói cho tiếng Việt. Nó nghe 17 nghìn giờ âm thanh **chưa ai ghi lời** để tự học, có 78 triệu tham số, và nén âm thanh 8 lần theo thời gian nên chạy nhanh. Bạn được phép công bố nó cho mọi người dùng.
@@ -169,4 +171,4 @@ Bài có **hai** khoảng trống, một về kỹ thuật và một về tiến
 4. Tìm một thí nghiệm nhỏ trong sổ giải thích được **vì sao** kết quả lớn tốt.
 5. Tìm một con số mà mọi công trình trước đều có, rồi kể lại chúng theo con số đó.
 
-Tiếp theo: [tình huống 4, khi có quá nhiều thứ để khoe](edward-nmt.md).
+Tiếp theo: đọc [EDWARD-NMT từng câu một](../papers/edward-nmt.md), rồi làm [tình huống 4, khi có quá nhiều thứ để khoe](edward-nmt.md).

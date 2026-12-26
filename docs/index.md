@@ -6,17 +6,17 @@ Repo dành cho sinh viên **chưa từng viết paper**. Bạn không cần gi�
 
 ## Bắt đầu từ bốn paper thật { #bon-paper }
 
-Hãy tưởng tượng bạn vừa chạy xong thí nghiệm của một trong bốn paper dưới đây. Trên bàn chỉ có mấy bảng số, chưa có chữ nào. Bạn sẽ viết gì?
+Bốn paper dưới đây là bài mẫu của cả repo. Mỗi paper có hai trang, nên đọc từ trái sang phải:
 
-| Trong tay bạn có | Từ kết quả tới bài viết | Đọc kỹ từng câu |
+| Đọc trước: từng câu | Đọc sau: tình huống | Giả sử trong tay bạn có |
 |---|---|---|
-| hệ thống đổi *one point two dollars* thành *$1.20* ngay khi người ta đang nói. Hơn cách đang dùng, nhưng vẫn kém cách đọc hết câu | [**Tình huống 1**](tinh-huong/streaming-itn.md) | [Streaming ITN](papers/streaming-itn.md)<br><small>Interspeech 2026</small> |
-| model sửa lỗi văn bản trong lúc văn bản còn đang sinh ra. Kết quả rất tốt, nhưng bài trước của bạn đã lấp mất khoảng trống | [**Tình huống 2**](tinh-huong/text-refinement.md) | [Text Refinement](papers/text-refinement.md)<br><small>EACL 2027</small> |
-| model tiếng nói cho tiếng Việt. Tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra | [**Tình huống 3**](tinh-huong/vip-vl.md) | [ViP-VL](papers/vip-vl.md)<br><small>Interspeech 2026</small> |
-| model dịch cắt được thành bốn cỡ. Có quá nhiều thứ để khoe | [**Tình huống 4**](tinh-huong/edward-nmt.md) | [EDWARD-NMT](papers/edward-nmt.md)<br><small>EMNLP 2026 Findings</small> |
+| [**Streaming ITN**](papers/streaming-itn.md)<br><small>Interspeech 2026</small> | [Tình huống 1](tinh-huong/streaming-itn.md) | hệ thống đổi *one point two dollars* thành *$1.20* ngay khi người ta đang nói. Hơn cách đang dùng, nhưng vẫn kém cách đọc hết câu |
+| [**Text Refinement**](papers/text-refinement.md)<br><small>EACL 2027</small> | [Tình huống 2](tinh-huong/text-refinement.md) | model sửa lỗi văn bản trong lúc văn bản còn đang sinh ra. Kết quả rất tốt, nhưng bài trước của bạn đã lấp mất khoảng trống |
+| [**ViP-VL**](papers/vip-vl.md)<br><small>Interspeech 2026</small> | [Tình huống 3](tinh-huong/vip-vl.md) | model tiếng nói cho tiếng Việt. Tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra |
+| [**EDWARD-NMT**](papers/edward-nmt.md)<br><small>EMNLP 2026 Findings</small> | [Tình huống 4](tinh-huong/edward-nmt.md) | model dịch cắt được thành bốn cỡ. Có quá nhiều thứ để khoe |
 
-- **Cột giữa** kể một tình huống giả tưởng dựa trên số liệu thật: từ cuốn sổ kết quả, chọn gì, bỏ gì, viết nháp ra sao, và vì sao bản đã đăng đọc thấy dễ. Bắt đầu ở [Từ kết quả tới bài viết](tinh-huong/index.md).
-- **Cột phải** phân tích từng câu đã đăng: nhiệm vụ, từ ngữ, ngữ pháp, mẫu câu để dùng lại.
+- **Đọc từng câu** để hiểu bài toán và thấy bản đã đăng được viết ra sao: nhiệm vụ của mỗi câu, từ ngữ, ngữ pháp, mẫu câu để dùng lại.
+- **Từ kết quả tới bài viết** là tình huống giả tưởng dựa trên số liệu thật. Gấp bài lại, giả sử bạn chỉ có mấy bảng số: chọn gì, bỏ gì, viết nháp ra sao để tới được bản vừa đọc? Xem [trang mở đầu](tinh-huong/index.md) của phần này.
 
 ## Bạn đang ở đâu { #o-dau }
 
@@ -41,7 +41,7 @@ Hãy tưởng tượng bạn vừa chạy xong thí nghiệm của một trong b
 
 **Chặng 1. Hiểu abstract và introduction gồm những gì.** Đọc ba trang Nhập môn theo thứ tự: [Paper là gì](nhap-mon/paper-la-gi.md), [Lập luận của một paper](nhap-mon/lap-luan.md), [Viết câu và đoạn dễ theo dõi](nhap-mon/viet-cau.md). Trang thứ hai quan trọng nhất.
 
-**Chặng 2. Xem một paper thật được dựng lên từ kết quả.** Làm [tình huống Streaming ITN](tinh-huong/streaming-itn.md) để thấy cách nghĩ, rồi đọc [trang phân tích từng câu](papers/streaming-itn.md) của chính bài đó để thấy cách viết. Ba bài còn lại có thể đọc sau, xem [bảng ở trên](#bon-paper).
+**Chặng 2. Đọc kỹ một paper thật, rồi dựng lại nó.** Đọc [Streaming ITN từng câu một](papers/streaming-itn.md) để thấy cách viết. Sau đó làm [tình huống Streaming ITN](tinh-huong/streaming-itn.md) để thấy cách nghĩ dẫn tới những câu đó. Ba bài còn lại có thể đọc sau, xem [bảng ở trên](#bon-paper).
 
 **Chặng 3. Tập viết với đề tài cho sẵn.** Mở [Khung viết](khung-viet.md), làm [Bài tập](bai-tap.md) từ bài 1 tới bài 6. Số liệu đã có, bạn chỉ lo phần viết.
 

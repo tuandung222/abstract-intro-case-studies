@@ -4,9 +4,6 @@
 
 Bài này khác loại với ba bài kia. Nó **công bố một model** để người khác dùng, thay vì đề xuất một phương pháp cho một bài toán cũ. Loại bài khác thì cách mở đầu và cách nêu khoảng trống cũng khác. Phần nên học nhất là [đoạn 4 của introduction](#i4), nơi khoảng trống được nêu trong đúng ba câu.
 
-!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
-    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/vip-vl.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
-
 ## Hiểu nhanh bài toán { #bai-toan }
 
 Muốn máy hiểu tiếng nói, người ta thường cho model nghe rất nhiều âm thanh **chưa có ai ghi lời**, để nó tự học các đặc điểm chung của tiếng nói. Sau đó chỉ cần một ít dữ liệu có lời để dạy việc cụ thể. Cách học này gọi là *self-supervised learning* (SSL).
@@ -340,3 +337,7 @@ Thử bỏ I5.2: ba thay đổi ở I5.3 trở thành ba thay đổi rời nhau,
 
 ??? question "Câu A2 có năm tên riêng. Thiếu thông tin gì về năm tên đó?"
     Không biết tên nào là mới, tên nào có sẵn từ công trình khác. *ChunkFormer* và *BEST-RQ* là có sẵn, ba tên còn lại là phần của bài.
+
+## Đọc tiếp { #doc-tiep }
+
+Bạn vừa xem bản **đã viết xong**. Bây giờ thử đi lại từ đầu: giả sử trong tay chỉ có các bảng kết quả của bài này, làm sao chọn được điều để nói và viết ra những câu trên? Xem [tình huống 3](../tinh-huong/vip-vl.md).

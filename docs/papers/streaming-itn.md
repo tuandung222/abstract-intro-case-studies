@@ -4,9 +4,6 @@
 
 Nên đọc bài này trước. Trong bốn bài, đây là bài có lập luận đầy đủ và dễ theo nhất, nên trang này giảng kỹ hơn các trang khác.
 
-!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
-    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/streaming-itn.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
-
 ## Hiểu nhanh bài toán { #bai-toan }
 
 Bạn chỉ cần hiểu đủ để theo được câu văn.
@@ -525,3 +522,7 @@ Tự trả lời trước khi mở đáp án.
 
 ??? question "Câu A6 dùng *comparable to* cho nhóm nào? Vì sao không dùng *outperforming*?"
     Cho nhóm không streaming. Nhóm này được đọc cả câu nên có lợi thế, và kết quả của nó vẫn tốt hơn một chút (3.63% so với 4.21% lỗi). Viết *outperforming* sẽ sai.
+
+## Đọc tiếp { #doc-tiep }
+
+Bạn vừa xem bản **đã viết xong**. Bây giờ thử đi lại từ đầu: giả sử trong tay chỉ có các bảng kết quả của bài này, làm sao chọn được điều để nói và viết ra những câu trên? Xem [tình huống 1](../tinh-huong/streaming-itn.md).

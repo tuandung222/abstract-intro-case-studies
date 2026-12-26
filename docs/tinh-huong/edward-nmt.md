@@ -3,6 +3,8 @@
 !!! note "Đây là tình huống giả tưởng"
     Các con số lấy từ paper [EDWARD-NMT](https://arxiv.org/abs/2610.32115). Chuyện *bạn vừa chạy xong thí nghiệm*, các lựa chọn và các bản nháp là do repo này dựng lại từ bản đã đăng, để luyện cách nghĩ. Nhóm tác giả có thể đã đi theo thứ tự khác.
 
+**Nên đọc trước:** [EDWARD-NMT, đọc kỹ từng câu](../papers/edward-nmt.md). Trang đó giải thích bài toán từ đầu. Các ký hiệu như A2 (câu 2 của abstract) hay I3 (đoạn 3 của introduction) ở đây cũng lấy từ đó.
+
 ## Trong tay bạn có gì { #trong-tay }
 
 Bạn làm một model dịch kiểu *Mixture-of-Experts* (MoE): bên trong có nhiều mạng con, mỗi chữ chỉ đi qua vài mạng. Điểm lạ là sau **một** lần huấn luyện, bạn cắt nó ra được bốn cỡ S, M, L, XL, giống bộ búp bê Nga lồng vào nhau.
@@ -39,7 +41,7 @@ Ghi chú rời:
 <small>Nguồn: Bảng 2, 3, 5, 6, 7, 11, 14 của paper. Bảng 14 ghi riêng hai chiều dịch, số 33.65 là trung bình của hai chiều.</small>
 
 !!! question "Thử trước khi đọc tiếp"
-    Dành mười phút. (1) Phần nào trong Bảng B giúp bản XL tăng điểm nhiều nhất? Bạn có đưa nó vào abstract không? (2) Bài này khoe điều gì: dịch tốt hơn, nhỏ hơn, hay một thứ khác?
+    Dành mười phút. (1) Phần nào trong Bảng B giúp bản XL tăng điểm nhiều nhất? Abstract đã đăng có nhắc nó không? Đoán xem vì sao. (2) Bài này khoe điều gì: dịch tốt hơn, nhỏ hơn, hay một thứ khác?
 
 ## Đừng khoe con số lớn nhất { #tin-chinh }
 

@@ -8,9 +8,6 @@ Introduction của bài này ngắn nhất trong bốn bài (374 từ) nhưng c�
 
 Trang này chỉ nói về abstract và introduction. Bản phân tích cả bài có ở [một repo khác](https://tuandung222.github.io/emnlp-findings-writing-anatomy/).
 
-!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
-    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/edward-nmt.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
-
 ## Hiểu nhanh bài toán { #bai-toan }
 
 *Mixture-of-Experts* (MoE) là kiểu model có nhiều mạng con, gọi là *expert*. Mỗi chữ đi vào chỉ được gửi tới vài expert. Giống một phòng khám có nhiều bác sĩ chuyên khoa: bệnh nhân chỉ gặp một hai người, không gặp tất cả.
@@ -334,3 +331,7 @@ Phần nói về công trình trước nằm ở mục Related Work riêng, nên
 
 ??? question "Che hết nội dung đoạn 2, chỉ chừa từ đầu tiên của mỗi câu. Bạn có đoán được lập luận không?"
     Được. *Despite* báo một điểm mạnh kèm khó khăn. *First* và *Second* báo hai vấn đề. *While* và *Although* báo hai cách chữa chưa đủ. *Consequently* báo khoảng trống.
+
+## Đọc tiếp { #doc-tiep }
+
+Bạn vừa xem bản **đã viết xong**. Bây giờ thử đi lại từ đầu: giả sử trong tay chỉ có các bảng kết quả của bài này, làm sao chọn được điều để nói và viết ra những câu trên? Xem [tình huống 4](../tinh-huong/edward-nmt.md).
