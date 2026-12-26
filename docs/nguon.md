@@ -11,7 +11,7 @@
 
 Nơi đăng lấy theo ghi chú của tác giả trên arXiv. Cả bốn bài dùng giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Hai bài Interspeech có mục riêng ghi rằng công cụ AI được dùng để chỉnh sửa và trau chuốt câu chữ, còn nội dung khoa học do tác giả làm.
+Hai bài Interspeech có mục riêng ghi rằng công cụ AI được dùng để chỉnh sửa câu chữ, còn nội dung khoa học do tác giả làm.
 
 ## Quyền tác giả
 
@@ -20,14 +20,14 @@ Hai bài Interspeech có mục riêng ghi rằng công cụ AI được dùng đ
 | Abstract trích nguyên văn | tác giả của từng paper. Phần tô vàng được thêm vào |
 | Introduction hiện ra khi bấm nút | tác giả của từng paper, arXiv phục vụ trực tiếp |
 | Lời phân tích, bảng, biểu đồ, bài tập | repo này, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Câu gợi ý viết lại, ví dụ LiveMinutes | repo này. LiveMinutes là ví dụ giả định, số liệu chỉ để minh họa |
+| Câu gợi ý viết lại, các ví dụ giả định | repo này. *LiveMinutes, LeafNote, GradeOnce, MeetVi* không có thật, số liệu chỉ để minh họa |
 
 Phân tích ở đây là nhận định khi đọc, không phải ý kiến của các tác giả.
 
 ## Cách đo
 
 - Đếm từ theo khoảng trắng. Trích dẫn không tính. Mỗi công thức tính là một từ.
-- Vai trò của từng câu trong [sơ đồ](so-sanh-introduction.md#so-do) được gán bằng tay, ghi trong `scripts/measure.py`.
+- Nhiệm vụ của từng câu trong [sơ đồ](so-sanh-introduction.md#so-do) được gán bằng tay, ghi trong `scripts/measure.py`.
 - Repo chỉ lưu số đo, không lưu nội dung introduction.
 
 ```bash

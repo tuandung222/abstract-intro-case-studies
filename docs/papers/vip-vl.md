@@ -2,25 +2,40 @@
 
 [Paper trên arXiv](https://arxiv.org/abs/2606.10360) · Interspeech 2026 · abstract 4 câu, introduction 5 đoạn
 
-**Bài toán.** Self-supervised learning (SSL) là cách cho model học từ âm thanh chưa có nhãn, rồi tinh chỉnh lại bằng một ít dữ liệu có nhãn. ViP-VL là một model như vậy cho tiếng Việt. Nó nén chuỗi âm thanh 8 lần theo thời gian để chạy nhanh, và tìm cách giữ chất lượng khi nén mạnh như thế.
+Bài này khác loại với ba bài kia. Nó **công bố một model** để người khác dùng, thay vì đề xuất một phương pháp cho một bài toán cũ. Loại bài khác thì cách mở đầu và cách nêu khoảng trống cũng khác. Phần nên học nhất là [đoạn 4 của introduction](#i4), nơi khoảng trống được nêu trong đúng ba câu.
 
-**Loại bài khác hẳn ba bài kia.** Đây là bài công bố một model để cộng đồng dùng. Vì vậy abstract mở bằng tên model, không mở bằng bài toán.
+## Hiểu nhanh bài toán { #bai-toan }
+
+Muốn máy hiểu tiếng nói, người ta thường cho model nghe rất nhiều âm thanh **chưa có ai ghi lời**, để nó tự học các đặc điểm chung của tiếng nói. Sau đó chỉ cần một ít dữ liệu có lời để dạy việc cụ thể. Cách học này gọi là *self-supervised learning* (SSL).
+
+ViP-VL là một model như vậy cho tiếng Việt. Nó nén chuỗi âm thanh lại 8 lần theo thời gian để chạy nhanh. Nén mạnh thì dễ mất các âm rất ngắn, và bài tìm cách nén mà vẫn giữ chất lượng.
 
 ## Lập luận chính { #lap-luan }
 
 Introduction có hai khoảng trống nối tiếp nhau:
 
-| | Khoảng trống | Lời đáp |
+| | Khoảng trống | Câu trả lời của bài |
 |---|---|---|
-| **Kỹ thuật** (đoạn 2, 3) | Nén 8 lần thì nhanh nhưng mất chi tiết, và chưa rõ kết quả tốt nhờ thiết kế hay nhờ nhiều dữ liệu | Tìm ra điều kiện để nén 8 lần mà vẫn tốt |
-| **Tiếng Việt** (đoạn 4) | Có model nhưng chậm, có model lớn nhưng không công bố | Model gọn, công bố trọng số |
+| **Về kỹ thuật** (đoạn 2, 3) | Nén 8 lần thì nhanh nhưng mất chi tiết. Chưa ai rõ kết quả tốt nhờ thiết kế hay nhờ nhiều dữ liệu | Tìm ra điều kiện để nén 8 lần mà vẫn tốt |
+| **Về tiếng Việt** (đoạn 4) | Có model nhưng chậm. Có model học từ rất nhiều dữ liệu nhưng không công bố | Model gọn, có công bố |
 
-## Abstract
+Khoảng trống thứ hai dễ hiểu với mọi người đọc. Khoảng trống thứ nhất cần kiến thức chuyên ngành. Bài đặt cái khó trước, cái dễ sau. Nếu bạn viết cho người đọc rộng hơn, thử đổi lại thứ tự này.
+
+## Abstract { #abstract }
 
 ??? quote "Đọc cả abstract"
     We present ViP-VL, an efficient Vietnamese Self-supervised speech Pretraining model leveraging Vector-quantization Learning. To bridge the gap between high-resolution audio and efficient processing, ViP-VL incorporates Acoustic Stacking and Receptive Field Alignment to enable a synchronized 8x subsampling rate within the ChunkFormer architecture, while further enhancing representation robustness through a specialized Mask Selection Strategy during pretraining on the BEST-RQ framework. Pretrained on 17,000 hours of unlabeled Vietnamese speech, our model establishes new state-of-the-art results across four major downstream tasks: Automatic Speech Recognition, Speech Emotion Recognition, Dialect Classification, and Speaker Verification. To facilitate future research and the development of high-performance Vietnamese speech technologies, we publicly release our pretrained weights and implementation at github.com/khanld/chunkformer.
 
 --8<-- "nhip-vip-abstract.html"
+
+| Câu | Nhiệm vụ | So với bài ITN |
+|---|---|---|
+| A1 | nói model là gì | bài ITN mở bằng bài toán |
+| A2 | phương pháp, kèm nửa câu về khó khăn | bài ITN dành hai câu cho hạn chế của cách cũ |
+| A3 | dữ liệu và kết quả | tương tự |
+| A4 | công bố | bài ITN không có |
+
+**Vì sao thứ tự khác?** Người đọc một bài công bố model thường đang tìm model để dùng. Họ hỏi: đây là model gì, cho ngôn ngữ nào, tốt cỡ nào, tải ở đâu. Bốn câu trả lời đúng bốn câu hỏi đó. Với bài đề xuất phương pháp, người đọc hỏi *vì sao cần cách mới*, nên phải bắt đầu từ vấn đề.
 
 <div class="cau" markdown>
 
@@ -29,11 +44,27 @@ Introduction có hai khoảng trống nối tiếp nhau:
 
 > ==We present== ViP-VL, an ==efficient Vietnamese== Self-supervised speech Pretraining model leveraging Vector-quantization Learning.
 
-Câu này trả lời ngay: tên gì, là loại gì, cho ngôn ngữ nào, dựa trên kỹ thuật nào. Hai tính từ *efficient* và *Vietnamese* chính là hai khoảng trống ở bảng trên.
+**Câu này nói gì.** Giới thiệu ViP-VL, một model tiếng nói cho tiếng Việt, gọn nhẹ, học theo kiểu tự giám sát.
 
-Mở bằng *We present* hợp với bài công bố model, dữ liệu hoặc công cụ. Người đọc tới để biết thứ này là gì và có dùng được không.
+**Nhiệm vụ.** Nói ngay sản phẩm là gì.
+
+**Viết như thế nào.** Chỉ 13 từ mà trả lời bốn câu hỏi:
+
+| Câu hỏi | Trong câu |
+|---|---|
+| Tên gì? | *ViP-VL* |
+| Loại gì? | *Self-supervised speech Pretraining model* |
+| Cho ai, có gì hay? | *efficient Vietnamese* |
+| Dựa trên kỹ thuật nào? | *Vector-quantization Learning* |
+
+Hai tính từ **efficient** và **Vietnamese** được chọn có lý do. Introduction sẽ nêu hai điều còn thiếu: model đủ nhanh, và model tiếng Việt được công bố. Mỗi tính từ ứng với một điều.
+
+*We present* hợp với một sản phẩm hoàn chỉnh: model, bộ dữ liệu, công cụ. *We propose* hợp với một ý tưởng hoặc phương pháp.
 
 <span class="mau">Mẫu</span> We present [NAME], an [quality] [scope] [type of model] built on [technique].
+{ .dongmau }
+
+<span class="mau ap">Áp dụng</span> We present LiveMinutes, an efficient live note-taker for Vietnamese meetings built on a pretrained language model.
 { .dongmau }
 
 </div>
@@ -45,9 +76,27 @@ Mở bằng *We present* hợp với bài công bố model, dữ liệu hoặc c
 
 > ==To bridge the gap between== high-resolution audio and efficient processing, ViP-VL incorporates Acoustic Stacking and Receptive Field Alignment ==to enable== a synchronized 8x subsampling rate within the ChunkFormer architecture, ==while further== enhancing representation robustness through a specialized Mask Selection Strategy during pretraining on the BEST-RQ framework.
 
-Cụm mở đầu rất tốt. Nó nêu hai mục tiêu mâu thuẫn nhau: giữ âm thanh chi tiết và xử lý nhanh.
+**Câu này nói gì.** Để vừa giữ được âm thanh chi tiết vừa xử lý nhanh, ViP-VL dùng hai kỹ thuật giúp nén 8 lần, và thêm một cách chọn phần âm thanh bị che khi huấn luyện.
 
-Phần sau thì quá tải. Trong một câu có năm tên riêng: *Acoustic Stacking*, *Receptive Field Alignment*, *ChunkFormer*, *Mask Selection Strategy*, *BEST-RQ*. Chỉ hai trong số đó là tên của công trình trước, nhưng câu không cho biết là hai tên nào. Có [gợi ý viết lại](#goi-y) ở dưới.
+**Nhiệm vụ.** Mô tả phương pháp.
+
+**Chỗ tốt: cụm mở đầu.** *To bridge the gap between high-resolution audio and efficient processing* nêu hai mong muốn mâu thuẫn nhau: muốn chi tiết thì phải giữ nhiều dữ liệu, muốn nhanh thì phải bớt đi. Chỉ một cụm đã nói được vì sao bài toán khó. Khi bài toán của bạn có hai mục tiêu trái nhau, khuôn *To bridge the gap between A and B* rất tiện.
+
+**Chỗ chưa tốt: phần còn lại.** Câu dài 46 từ và có **năm tên riêng**:
+
+| Tên | Là gì | Của ai |
+|---|---|---|
+| *Acoustic Stacking* | ghép các khung âm thanh liền nhau | bài này điều chỉnh |
+| *Receptive Field Alignment* | canh cho phần ghép khớp với phần model nhìn thấy | bài này |
+| *ChunkFormer* | kiến trúc model | có sẵn từ bài khác |
+| *Mask Selection Strategy* | cách chọn phần âm thanh để che | bài này |
+| *BEST-RQ* | cách huấn luyện | có sẵn từ bài khác |
+
+Câu gốc không cho biết tên nào là mới, tên nào là có sẵn. Đây là thông tin người đọc cần nhất ở câu phương pháp, vì họ muốn biết bài **đóng góp** gì.
+
+So với A5 của [Text Refinement](text-refinement.md#a5): câu kia dài 54 từ nhưng có đánh số, và hai phần đầu nói rõ dùng để làm gì. Vì vậy nó dễ theo hơn dù dài hơn. Câu dài vẫn theo được nếu mỗi phần có ranh giới rõ.
+
+Có [bản viết lại](#goi-y) ở dưới.
 
 </div>
 
@@ -58,16 +107,22 @@ Phần sau thì quá tải. Trong một câu có năm tên riêng: *Acoustic Sta
 
 > ==Pretrained on 17,000 hours== of unlabeled Vietnamese speech, our model establishes new state-of-the-art results across ==four major downstream tasks:== Automatic Speech Recognition, Speech Emotion Recognition, Dialect Classification, and Speaker Verification.
 
-*Pretrained on 17,000 hours* đưa quy mô lên đầu câu dưới dạng cụm phụ, nên câu không cần thêm một mệnh đề riêng. Dấu hai chấm mở ra tên bốn bài toán, cụ thể hơn nhiều so với *multiple tasks*.
+**Câu này nói gì.** Model học từ 17 nghìn giờ âm thanh tiếng Việt chưa ghi lời, và đạt kết quả tốt nhất từ trước tới nay trên bốn bài toán.
 
-**Cẩn thận với *state-of-the-art*.** Câu này đúng theo một thước đo cho mỗi bài toán, nhưng không đúng ở mọi thước đo:
+**Nhiệm vụ.** Nêu quy mô và kết quả.
 
-- **Nhận dạng giọng nói (Bảng 3):** WER trung bình tốt nhất (13.76%), nhưng chỉ dẫn đầu ở một trong năm tập test.
-- **Nhận diện người nói (Bảng 5):** EER tốt nhất (3.639%), nhưng minDCF đứng thứ hai (0.518, trong khi Wav2vec2-Large-Vi đạt 0.504).
+**Viết như thế nào.** *Pretrained on 17,000 hours* là một cụm phân từ đặt ở đầu câu. Nhờ vậy quy mô dữ liệu được nói xong trong bốn từ, mệnh đề chính dành cho kết quả. Chủ ngữ ẩn của *Pretrained* phải trùng với chủ ngữ của mệnh đề chính, ở đây là *our model*. Viết *Pretrained on 17,000 hours, experiments show...* là sai, vì thí nghiệm không được huấn luyện.
 
-Số liệu này có đủ trong thân bài, nhưng abstract không nhắc tới. Viết *best average WER* sẽ chính xác hơn.
+Sau dấu hai chấm là tên bốn bài toán. Viết *four major downstream tasks* rồi dừng thì chưa rõ là bốn bài toán nào. Kể tên ra chỉ tốn thêm 11 từ và cho biết ngay phạm vi.
 
-<span class="mau">Mẫu</span> Pretrained on [amount] of [data], our model [result] on [number] tasks: [task 1], [task 2], and [task 3].
+**Cần cẩn thận với *state-of-the-art*.** Cụm này nghĩa là "tốt nhất hiện nay". Đối chiếu với các bảng trong bài:
+
+- **Nhận dạng giọng nói (Bảng 3):** tỉ lệ sai **trung bình** thấp nhất (13.76%), nhưng chỉ đứng đầu ở một trong năm tập kiểm tra.
+- **Nhận diện người nói (Bảng 5):** đứng đầu theo thước đo EER (3.639%), đứng thứ hai theo minDCF (0.518 so với 0.504).
+
+Vậy câu này đúng theo **một** thước đo cho mỗi bài toán. Số liệu có đủ trong thân bài, nhưng abstract không nói rõ. Cách viết chính xác hơn là gọi tên thước đo: *the lowest average word error rate*.
+
+<span class="mau">Mẫu</span> Pretrained on [amount] of [data], our model achieves [result with metric] on [number] tasks: [task 1], [task 2], and [task 3].
 { .dongmau }
 
 </div>
@@ -79,7 +134,11 @@ Số liệu này có đủ trong thân bài, nhưng abstract không nhắc tới
 
 > ==To facilitate== future research and the development of high-performance Vietnamese speech technologies, ==we publicly release== our pretrained weights and implementation at github.com/khanld/chunkformer.
 
-Với loại bài này, việc công bố là một đóng góp thật sự. Ở [đoạn 4](#i4), bài chỉ ra một model lớn không công bố trọng số. A4 đáp lại đúng điểm đó.
+**Câu này nói gì.** Nhóm tác giả công bố trọng số của model và mã nguồn.
+
+**Nhiệm vụ.** Với loại bài này, việc công bố là một **đóng góp thật sự**. Đoạn 4 của introduction sẽ nói một model tiếng Việt học từ 70 nghìn giờ âm thanh không được công bố. A4 trả lời đúng điểm đó.
+
+**Viết như thế nào.** Câu nêu mục đích trước (*To facilitate future research...*), hành động sau (*we publicly release*). Phần mục đích khá chung và dài 12 từ, có thể bỏ bớt. Phần quan trọng là nói **rõ công bố những gì**: *pretrained weights and implementation*. Nếu chỉ viết *we release our model* thì không rõ mã huấn luyện có được công bố hay không.
 
 </div>
 
@@ -87,27 +146,29 @@ Với loại bài này, việc công bố là một đóng góp thật sự. Ở
 
 Do repo này viết, nội dung lấy từ mục 2 của paper:
 
-> <b class="so">A2a</b> Compressing speech 8 times in time makes a model fast, but it can blur short sounds and desynchronize the masks from the encoder.
+> <b class="so">A2a</b> Compressing speech 8 times in time makes a model fast, but it can blur short sounds, and one compressed frame may mix hidden and visible input.
 >
-> <b class="so">A2b</b> ViP-VL fixes this by stacking input frames to match what each compressed frame covers, and by treating a compressed frame as masked only when at least 80% of its input frames are masked.
+> <b class="so">A2b</b> ViP-VL fixes this by stacking input frames to match what each compressed frame covers, and by treating a compressed frame as hidden only when at least 80% of its input frames are hidden.
 >
 > <b class="so">A2c</b> It builds on two existing components, the BEST-RQ objective and the ChunkFormer encoder.
 
-Ba câu thay cho một. Câu đầu nêu khó khăn, câu thứ hai nói cách giải bằng lời thường, câu cuối tách phần có sẵn ra khỏi phần mới. Tổng số từ tăng, đổi lại người ngoài ngành hẹp vẫn theo được.
+**Đổi gì.** Ba câu, mỗi câu một nhiệm vụ: khó khăn, cách giải, phần có sẵn. Ba tên kỹ thuật mới được thay bằng lời mô tả. Hai tên còn lại được nói rõ là **có sẵn** (*existing components*).
 
-## Introduction
+**Đổi lại.** Tổng số từ tăng từ 46 lên gần 70. Nếu bị giới hạn số từ, giữ A2a và A2b, chuyển A2c vào introduction.
+
+## Introduction { #introduction }
 
 --8<-- "nhip-vip-intro.html"
 
-| Đoạn | Tiêu đề in đậm trong bài | Việc của đoạn |
+| Đoạn | Tiêu đề in đậm trong bài | Nhiệm vụ |
 |---|---|---|
-| [1](#i1) | (không có) | SSL là gì và vì sao hợp với tiếng Việt |
-| [2](#i2) | *Speech SSL* | Từ cả lĩnh vực thu hẹp về một phương pháp |
-| [3](#i3) | (không có) | Đánh đổi giữa tốc độ và chi tiết |
-| [4](#i4) | *Vietnamese Speech SSL* | Khoảng trống cho tiếng Việt |
-| [5](#i5) | *Contributions* | Phát hiện, phương pháp, kết quả |
+| [1](#i1) | (không có) | SSL là gì, vì sao hợp với tiếng Việt |
+| [2](#i2) | *Speech SSL* | tóm tắt cả lĩnh vực, dừng ở phương pháp sẽ dùng |
+| [3](#i3) | (không có) | đánh đổi giữa tốc độ và chi tiết |
+| [4](#i4) | *Vietnamese Speech SSL* | khoảng trống cho tiếng Việt |
+| [5](#i5) | *Contributions* | phát hiện, phương pháp, kết quả |
 
-Bài không có mục Related Work, nên introduction làm luôn việc này. Tiêu đề in đậm ở đầu đoạn giúp chia một introduction 561 từ thành các phần dễ tìm. Bài cũng không dùng gạch đầu dòng cho phần đóng góp.
+Bài không có mục Related Work, nên introduction làm luôn việc này. Tác giả đặt **tiêu đề in đậm ngay đầu đoạn** để chia 561 từ thành các phần dễ tìm. Cách này hợp với bài hội nghị ngắn, nơi không đủ chỗ cho tiêu đề riêng một dòng.
 
 ### Đoạn 1: Bối cảnh { #i1 }
 
@@ -119,9 +180,15 @@ Bài không có mục Related Work, nên introduction làm luôn việc này. Ti
 <li><b>I1.3</b> <span>Cách này có lợi cho ngôn ngữ ít dữ liệu như tiếng Việt. (31 từ)</span></li>
 </ul>
 
-Đoạn đi từ kỹ thuật chung tới lý do chọn tiếng Việt trong ba câu. Thứ tự này gọn, nhưng nội dung khá chung: đổi *Vietnamese* thành tên một ngôn ngữ khác thì đoạn vẫn đúng. Một con số về lượng dữ liệu có nhãn của tiếng Việt sẽ làm đoạn này riêng hơn.
+**Mạch của đoạn.** Ba câu đi từ rộng tới hẹp: kỹ thuật SSL đang tiến bộ → nó hoạt động ra sao → nó hợp với ngôn ngữ ít dữ liệu như tiếng Việt.
 
-### Đoạn 2: Tổng quan các phương pháp { #i2 }
+**1. Câu cuối trả lời "vì sao tiếng Việt?".** I1.3 nói SSL có ích khi dữ liệu có nhãn hiếm, và tiếng Việt thuộc trường hợp đó. Nhờ vậy việc chọn tiếng Việt có một lý do kỹ thuật.
+
+**2. Chỗ còn chung chung.** Thử thay *Vietnamese* bằng *Thai* hay *Swahili*: cả đoạn vẫn đúng. Đó là dấu hiệu đoạn văn chưa nói gì riêng về bài toán của mình. Một con số sẽ sửa được: tiếng Việt có bao nhiêu giờ dữ liệu có nhãn, so với tiếng Anh?
+
+Câu I1.1 thuộc kiểu mở bài *lĩnh vực X gần đây tiến bộ nhiều*. Kiểu này dễ viết nhất và cũng ít thông tin nhất. Nếu bị giới hạn số từ, đây là câu nên bỏ đầu tiên.
+
+### Đoạn 2: Tóm tắt cả lĩnh vực trong một đoạn { #i2 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2606.10360v2#S1.p2">Mở bản gốc tại đây</button>
 
@@ -136,16 +203,30 @@ Bài không có mục Related Work, nên introduction làm luôn việc này. Ti
 <li><b>I2.8</b> <span><em>Nevertheless,</em> các bản cài đặt công khai không đạt kết quả như bài gốc. (26 từ)</span></li>
 </ul>
 
-**Tóm tắt lĩnh vực theo hình phễu.** Câu đầu nêu hai nhóm. Các câu sau đi qua từng nhóm, tới chỗ hai nhóm gặp nhau, rồi dừng ở BEST-RQ là phương pháp bài sẽ dùng. Mỗi phương pháp chỉ được nhắc cùng **một** đặc điểm riêng.
+**Mạch của đoạn.** Tác giả phải giới thiệu sáu phương pháp cho người chưa biết. Cách làm là đi theo hình phễu:
 
-**Động từ cho biết quan hệ giữa các công trình.** *Unified* nói W2v-BERT gộp hai nhóm. *Simplified* nói BEST-RQ rút gọn cách trước. Chỉ cần đọc động từ là thấy lĩnh vực đã đi như thế nào.
+> cả lĩnh vực có hai nhóm → nhóm một → nhóm hai → một phương pháp gộp hai nhóm → một phương pháp rút gọn, và đây là phương pháp bài sẽ dùng
 
-**Kết đoạn bằng một vấn đề cụ thể.** I2.8 nêu một khó khăn mà người làm nghề hay gặp: mã công khai chạy ra kết quả kém hơn bài báo. Đây là lý do thực tế để tìm hiểu lại phương pháp.
+**1. Câu đầu cho biết có mấy nhóm.** I2.1 nói có hai nhóm và gọi tên cả hai. Các câu sau chỉ việc lần lượt nói về từng nhóm.
 
-<span class="mau">Mẫu</span> [Field] falls into two groups: [A] and [B]. [Method 1] does [trait]. [Method 2] unifies both by [trait]. [Method 3] simplifies this with [trait]. Nevertheless, [practical problem].
+**2. Mỗi phương pháp một đặc điểm.** Bài không mô tả đầy đủ từng cái. Mỗi phương pháp chỉ được nhắc cùng **một** điểm khác biệt. Đây là mức vừa đủ cho introduction.
+
+**3. Động từ cho biết các phương pháp liên quan với nhau ra sao.** So hai cách viết:
+
+> **Danh sách:** W2v-BERT uses two losses. BEST-RQ uses random projection.
+>
+> **Có quan hệ:** W2v-BERT **unified** the two groups. BEST-RQ **simplified** the pipeline.
+
+*Unified* (gộp lại) và *simplified* (rút gọn) kể được lĩnh vực đã đi từ đâu tới đâu. *Uses* thì không.
+
+Một số động từ dùng được cho việc này: *extended* (mở rộng), *unified* (gộp), *simplified* (rút gọn), *replaced* (thay thế), *generalized* (tổng quát hóa).
+
+**4. Kết đoạn bằng một khó khăn có thật.** Sau khi khen BEST-RQ, I2.8 nói rằng các bản cài đặt công khai không đạt kết quả như bài gốc. Ai từng chạy lại mã của người khác đều hiểu chuyện này. Nó cho bài một lý do thực tế để tìm hiểu lại phương pháp, và mở đường cho đoạn 3.
+
+<span class="mau">Mẫu</span> [Field] falls into two groups: [A] and [B]. [Method 1] does [trait]. [Method 2] unified both by [trait]. [Method 3] simplified this with [trait]. Nevertheless, [practical problem].
 { .dongmau }
 
-### Đoạn 3: Đánh đổi giữa tốc độ và chi tiết { #i3 }
+### Đoạn 3: Nhanh hơn thì mất gì, kể qua một con số { #i3 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2606.10360v2#S1.p3">Mở bản gốc tại đây</button>
 
@@ -159,39 +240,56 @@ Bài không có mục Related Work, nên introduction làm luôn việc này. Ti
 <li><b>I3.7</b> <span>Khi đó model bỏ lỡ các âm ngắn và lỗi tăng lên. (25 từ)</span></li>
 </ul>
 
-**Một thước đo đi suốt ba câu.** Khung 20ms, 40ms, rồi 80ms. Người đọc không cần nhớ chi tiết từng model mà vẫn thấy xu hướng: khung càng dài thì càng nhanh. Cách này tốt hơn việc lần lượt gọi mỗi model là *faster*.
+**Mạch của đoạn.** Ba câu đầu nói các công trình trước đã nhanh dần lên. Hai câu giữa nêu một điều chưa ai làm rõ. Hai câu cuối nói nhanh hơn thì mất gì.
 
-**Sau đó mới nói cái giá.** I3.6 và I3.7 cho thấy vì sao không thể cứ kéo dài khung mãi. Muốn nhanh thì mất chi tiết, nên mới cần một cách giải mới.
+**1. Dùng một thước đo cho cả đoạn.** Tác giả không viết *A is fast, B is faster, C is the fastest*. Bài dùng độ dài khung âm thanh: **20ms → 40ms → 80ms**. Khung càng dài thì chuỗi càng ngắn và model càng nhanh. Không cần nhớ tên model vẫn thấy các công trình đang đi theo hướng nào.
 
-**I3.5 biến một phê bình thành câu hỏi nghiên cứu.** Câu hỏi đó là: nhờ thiết kế hay nhờ dữ liệu? I5.1 nhận việc khảo sát, I5.2 đưa ra câu trả lời, và mục 3.1 của paper đưa ra bằng chứng.
+Khi kể nhiều công trình, hãy tìm một con số mà công trình nào cũng có, rồi kể theo con số đó.
 
-**Điểm cần cẩn thận:** I3.4 viết *"brute force"* khi nói về công trình khác. Ý phê bình đã đủ rõ nếu chỉ viết rằng họ chưa tách riêng ảnh hưởng của thiết kế và của dữ liệu.
+**2. Nói lợi ích trước, tác hại sau.** Nếu nén nhiều hơn thì nhanh hơn, sao không lên hẳn 160ms? I3.6 và I3.7 trả lời: nén quá mức thì mất các âm ngắn và lỗi tăng lên. Hai câu này cho thấy bài toán thật sự khó, vì không thể cứ kéo một phía mãi.
 
-### Đoạn 4: Khoảng trống nghiên cứu { #i4 }
+**3. Biến một lời phê bình thành câu hỏi nghiên cứu.** I3.4 nói các công trình kia dựa vào dữ liệu lớn mà ít kiểm chứng thiết kế. I3.5 đi tiếp: vậy *không rõ* kết quả tốt nhờ thiết kế hay nhờ dữ liệu. Câu hỏi đó trở thành việc bài sẽ làm: I5.1 nhận việc khảo sát, I5.2 nêu câu trả lời, mục 3.1 của paper đưa bằng chứng.
+
+*It remains unclear whether A or B* là cách nêu khoảng trống rất hữu ích. Nó không nói ai sai, chỉ nói điều chưa ai biết.
+
+**4. Một cụm có thể nhẹ hơn.** I3.4 dùng cụm *"brute force"* (chỉ dựa vào khối lượng lớn) khi nói về công trình của người khác. Bỏ cụm đó đi, ý phê bình vẫn đủ: họ chưa tách riêng ảnh hưởng của thiết kế và của dữ liệu. Tác giả của các bài đó có thể là reviewer của bạn.
+
+<span class="mau">Mẫu</span> It remains unclear whether [improvement] comes from [factor A] or [factor B].
+{ .dongmau }
+
+### Đoạn 4: Khoảng trống trong ba câu { #i4 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2606.10360v2#S1.p4">Mở bản gốc tại đây</button>
 
 <ul class="mach">
 <li><b>I4.1</b> <span><em>While...</em> Model SSL tiếng Việt đầu tiên học từ 13 nghìn giờ âm thanh, nhưng chậm. (25 từ)</span></li>
-<li><b>I4.2</b> <span>VietASR học từ 70.000 giờ, <em>nhưng</em> không công bố trọng số. (15 từ)</span></li>
+<li><b>I4.2</b> <span>VietASR học từ 70 nghìn giờ, <em>nhưng</em> không công bố trọng số. (15 từ)</span></li>
 <li><b>I4.3</b> <span><em>This leaves a critical gap:</em> chưa có model nào vừa nhẹ khi triển khai vừa công khai. (26 từ)</span></li>
 </ul>
 
-Đoạn ngắn nhất và nên học thuộc nhất của bài.
+Đoạn này chỉ có 66 từ, và là đoạn dễ học theo nhất trong bốn bài. Mỗi câu một việc:
 
-| Câu | Điều đã có | Điều còn thiếu | Từ tương ứng ở I4.3 |
-|---|---|---|---|
-| I4.1 | model SSL cho tiếng Việt | tốc độ | *computationally optimized* |
-| I4.2 | quy mô rất lớn | trọng số công khai | *publicly accessible* |
+| Câu | Công trình | Điều đã làm được | Điều còn thiếu | Từ tương ứng ở I4.3 |
+|---|---|---|---|---|
+| I4.1 | model đầu tiên cho tiếng Việt | học từ 13 nghìn giờ | chạy chậm | *computationally optimized* |
+| I4.2 | VietASR | học từ 70 nghìn giờ | không công bố trọng số | *publicly accessible* |
+| I4.3 | chưa có ai | | cả hai | *both ... and ...* |
 
-Mỗi câu nêu một công trình, một điểm mạnh, một điểm thiếu. Câu thứ ba cộng hai điểm thiếu lại bằng *both... and...*. Không có từ thừa.
+**1. Câu thứ ba cộng hai điều thiếu lại.** I4.1 thiếu tốc độ, I4.2 thiếu việc công bố. I4.3 nói lĩnh vực thiếu một model *vừa* nhanh *vừa* công khai. Mỗi vế của *both... and...* lấy từ đúng một câu phía trước. Câu kết luận không cần thêm thông tin nào ngoài hai câu trước.
 
-**Một chỗ cần nói rõ hơn:** I4.2 viết rằng VietASR không công bố trọng số, nhưng mục 3.2 lại dùng một bản VietASR đã tinh chỉnh được công bố. Có lẽ I4.2 muốn nói tới trọng số của bản pretrained. Thêm một từ *pretrained* là hết mâu thuẫn. Câu nêu khoảng trống thường bị đọc kỹ nhất, nên từng từ ở đây phải chính xác.
+**2. Hai con số chuẩn bị cho đoạn sau.** 13 nghìn giờ và 70 nghìn giờ cho biết các bài trước dùng bao nhiêu dữ liệu. Tới I5.4, khi bài nói mình dùng 17 nghìn giờ, đã có sẵn số để so: ít hơn VietASR khoảng bốn lần.
+
+**3. Cụm *This leaves a critical gap:* báo thẳng.** Ở bài ITN, khoảng trống phải tự suy ra từ hai câu. Ở đây tác giả nói thẳng. Người mới viết nên theo cách này, vì không ai bỏ lỡ được.
+
+**4. Một chỗ cần nói rõ hơn.** I4.2 viết VietASR không công bố trọng số, nhưng mục 3.2 của paper lại dùng một bản VietASR được công bố. Có lẽ I4.2 muốn nói tới trọng số của bản *pretrained*, còn bản được công bố là bản đã huấn luyện tiếp. Thêm một chữ *pretrained* là hết mâu thuẫn. Câu nêu khoảng trống là câu bị soi kỹ nhất, nên từng chữ phải chính xác.
 
 <span class="mau">Mẫu</span> While [work 1] achieved [strength], it [shortfall 1]. [Work 2] showed [strength] but [shortfall 2]. This leaves a gap: [field] lacks a [thing] that is both [fix 1] and [fix 2].
 { .dongmau }
 
-### Đoạn 5: Phát hiện và phương pháp { #i5 }
+<span class="mau ap">Áp dụng</span> While trigger-based tools respond instantly, they miss new wordings. Offline summarizers catch these but only after the meeting. This leaves a gap: teams lack a note-taker that is both immediate and complete.
+{ .dongmau }
+
+### Đoạn 5: Phát hiện trước, phương pháp sau { #i5 }
 
 <button class="goc" type="button" data-src="https://arxiv.org/html/2606.10360v2#S1.p5">Mở bản gốc tại đây</button>
 
@@ -199,22 +297,43 @@ Mỗi câu nêu một công trình, một điểm mạnh, một điểm thiếu.
 <li><b>I5.1</b> <span>Khảo sát có hệ thống cách SSL hoạt động khi nén 8 lần. (17 từ)</span></li>
 <li><b>I5.2</b> <span><em>We find that...</em> masking (che bớt đầu vào để model đoán lại) phải đồng bộ với mức nén của encoder. (19 từ)</span></li>
 <li><b>I5.3</b> <span><em>Based on this insight...</em> sửa BEST-RQ bằng ba thay đổi. (29 từ)</span></li>
-<li><b>I5.4</b> <span>Tên model, 17.000 giờ âm thanh, 78 triệu tham số. (23 từ)</span></li>
+<li><b>I5.4</b> <span>Tên model, 17 nghìn giờ âm thanh, 78 triệu tham số. (23 từ)</span></li>
 <li><b>I5.5</b> <span>State-of-the-art trên bốn bài toán. (27 từ)</span></li>
 </ul>
 
-**Phương pháp có lý do.** I5.2 nêu điều nhóm tác giả tìm ra. I5.3 nói phương pháp dựa trên điều đó. Nếu bỏ I5.2, ba thay đổi ở I5.3 chỉ còn là ba mẹo ghép lại. Đây cũng là chỗ abstract nên học theo: A2 kể tên các mẹo nhưng không nói phát hiện này.
+**Mạch của đoạn.** Năm câu: khảo sát điều gì → tìm ra điều gì → từ đó làm gì → sản phẩm → kết quả. Bài không dùng gạch đầu dòng cho phần đóng góp. Một đoạn văn có thứ tự rõ vẫn làm được việc đó.
 
-**Con số có mốc sẵn.** Ở I5.4, 17.000 giờ có ý nghĩa vì đoạn 4 vừa cho hai mốc là 13 nghìn và 70.000. Người đọc tự thấy model dùng ít dữ liệu hơn VietASR nhiều.
+**1. Nêu phát hiện rồi mới nêu phương pháp.** I5.2 nói nhóm tác giả tìm ra rằng phần âm thanh bị che phải khớp với mức nén của model thì kết quả mới tốt. I5.3 bắt đầu bằng *Based on this insight* (dựa trên phát hiện này) rồi mới kể ba thay đổi.
 
-**Điểm yếu:** I5.5 gần như chép lại A3. Đây là chỗ tốt để thêm một con số, ví dụ WER trung bình 13.76%.
+Thử bỏ I5.2: ba thay đổi ở I5.3 trở thành ba thay đổi rời nhau, không rõ vì sao chọn đúng ba thứ đó. Có I5.2, cả ba đều phục vụ một nguyên tắc.
+
+Đây cũng là điều abstract đang thiếu. A2 chỉ gợi ý bằng một chữ *synchronized*, không nói đó là phát hiện của bài. Nếu viết lại, nên đưa phát hiện này lên abstract.
+
+**2. Con số có nghĩa nhờ có số để so.** 17 nghìn giờ ở I5.4 là nhiều hay ít? Đoạn 4 vừa cho hai con số khác để so.
+
+**3. Chỗ lặp lại.** I5.5 gần như chép lại A3, vẫn không có số. Lặp lại ý chính là bình thường, nhưng mỗi lần nên thêm một thứ. Ở đây có thể thêm tỉ lệ sai trung bình 13.76%.
 
 <span class="mau">Mẫu</span> We study [question] and find that [insight]. Based on this, we [change 1], [change 2], and [change 3].
 { .dongmau }
 
-## Điều nên học từ bài này
+<span class="mau ap">Áp dụng</span> We study how decisions are made in 50 past meetings and find that most are confirmed by a second speaker. Based on this, we hold each proposal until someone agrees.
+{ .dongmau }
 
-1. Viết khoảng trống trong ba câu như đoạn 4.
-2. Dùng một thước đo chung để kể sự phát triển của lĩnh vực: 20ms, 40ms, 80ms.
-3. Nêu phát hiện trước, rồi mới nêu phương pháp.
-4. Cho số của công trình trước để số của mình có mốc so sánh.
+## Điều nên học từ bài này { #rut-ra }
+
+1. **Chọn cách mở theo loại bài.** Công bố model hoặc dữ liệu thì mở bằng sản phẩm. Đề xuất phương pháp thì mở bằng bài toán.
+2. **Nêu khoảng trống trong ba câu:** công trình 1 thiếu A, công trình 2 thiếu B, chưa ai có cả A và B.
+3. **Kể sự phát triển của lĩnh vực bằng một thước đo chung,** như 20ms, 40ms, 80ms.
+4. **Nêu phát hiện trước phương pháp,** để phương pháp có lý do.
+5. **Phân biệt phần mới với phần có sẵn** ngay trong câu mô tả phương pháp.
+
+## Câu hỏi ôn tập { #on-tap }
+
+??? question "Nếu bạn công bố một bộ dữ liệu, câu đầu abstract nên viết thế nào?"
+    Mở bằng sản phẩm: *We present [tên], a [quy mô] dataset of [loại dữ liệu] for [việc gì].* Câu này cho biết đó là gì, lớn cỡ nào và dùng vào việc gì.
+
+??? question "Vì sao đoạn 4 thuyết phục dù chỉ có ba câu?"
+    Mỗi câu nêu một công trình với một điểm mạnh và một điểm thiếu. Câu thứ ba chỉ cộng hai điểm thiếu lại, không thêm gì mới. Kết luận vì vậy kiểm tra được ngay từ hai câu trước.
+
+??? question "Câu A2 có năm tên riêng. Thiếu thông tin gì về năm tên đó?"
+    Không biết tên nào là mới, tên nào có sẵn từ công trình khác. *ChunkFormer* và *BEST-RQ* là có sẵn, ba tên còn lại là phần của bài.

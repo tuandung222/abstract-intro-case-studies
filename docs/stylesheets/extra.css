@@ -104,3 +104,11 @@
 .v-tH, .v-tG, .v-tD { fill: #fff; }
 [data-md-color-scheme="slate"] .v-t { fill: #111; }
 [data-md-color-scheme="slate"] .v-tB { fill: #fff; }
+
+/* Từ có chú thích khi rê chuột: gạch chấm mảnh, không lấn chữ */
+.md-typeset abbr { text-decoration: none; border-bottom: .06rem dotted var(--md-default-fg-color--light); cursor: help; }
+
+/* Nhãn "Áp dụng" khác nhãn "Mẫu" */
+.md-typeset .mau.ap { background: transparent; color: var(--rhythm-long); border: .05rem solid var(--rhythm-long); }
+[data-md-color-scheme="slate"] .md-typeset .mau.ap { color: var(--rhythm-long); }
+.md-typeset .task-list-item { margin: .2em 0; }

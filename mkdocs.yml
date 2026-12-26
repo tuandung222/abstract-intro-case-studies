@@ -1,5 +1,5 @@
-site_name: Cách viết abstract và introduction qua bốn paper
-site_description: Phân tích từng câu abstract và introduction của bốn paper về tiếng nói và ngôn ngữ.
+site_name: Học viết abstract và introduction qua bốn paper
+site_description: Hướng dẫn viết abstract và introduction cho người chưa từng viết paper, qua bốn paper thật.
 site_url: https://tuandung222.github.io/abstract-intro-case-studies/
 repo_url: https://github.com/tuandung222/abstract-intro-case-studies
 repo_name: abstract-intro-case-studies
@@ -17,6 +17,7 @@ theme:
     - navigation.tabs
     - navigation.top
     - navigation.footer
+    - content.tooltips
     - search.highlight
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -32,7 +33,7 @@ theme:
 
 watch: [snippets]
 
-extra_javascript: [javascripts/ban-goc.js]
+extra_javascript: [javascripts/ban-goc.js, javascripts/chu-thich.js]
 extra_css: [stylesheets/extra.css]
 
 plugins:
@@ -40,6 +41,7 @@ plugins:
       lang: [vi, en]
 
 markdown_extensions:
+  - abbr
   - admonition
   - attr_list
   - tables
@@ -49,16 +51,22 @@ markdown_extensions:
   - pymdownx.mark
   - pymdownx.superfences
   - pymdownx.tabbed: {alternate_style: true}
+  - pymdownx.tasklist: {custom_checkbox: true, clickable_checkbox: true}
   - pymdownx.snippets:
       base_path:
         - !relative $config_dir/snippets
       check_paths: true
+      auto_append: [chu-thich.md]
 
 validation:
   links: {anchors: warn, not_found: warn}
 
 nav:
   - Trang chủ: index.md
+  - Nhập môn:
+      - Paper là gì: nhap-mon/paper-la-gi.md
+      - Lập luận của một paper: nhap-mon/lap-luan.md
+      - Viết câu và đoạn dễ theo dõi: nhap-mon/viet-cau.md
   - Bốn paper:
       - Streaming ITN: papers/streaming-itn.md
       - Text Refinement: papers/text-refinement.md
@@ -68,10 +76,12 @@ nav:
       - Tám đặc điểm chung: dac-diem.md
       - So sánh bốn abstract: so-sanh-abstract.md
       - So sánh bốn introduction: so-sanh-introduction.md
-      - Hai cách viết một lập luận: viet-lai.md
+      - Hai cách viết cùng một lập luận: viet-lai.md
       - Điểm cần tránh: diem-can-tranh.md
   - Luyện viết:
       - Khung viết: khung-viet.md
       - Mẫu câu và từ vựng: mau-cau.md
       - Bài tập: bai-tap.md
-  - Nguồn: nguon.md
+  - Tra cứu:
+      - Tra thuật ngữ: thuat-ngu.md
+      - Nguồn và bản quyền: nguon.md
