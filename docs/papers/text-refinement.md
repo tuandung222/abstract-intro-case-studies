@@ -6,6 +6,9 @@ Tên đầy đủ: *Adaptive Synchronous Text Stream Refinement via Monotonic La
 
 Bài này nối tiếp [Streaming ITN](streaming-itn.md) và có chung nhiều tác giả. Nên đọc bài kia trước. Ở bài này nên chú ý hai điều: cách **đặt tên cho bài toán** và cách **dùng đặc điểm của bài toán để dẫn tới lời giải**.
 
+!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
+    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/text-refinement.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
+
 ## Hiểu nhanh bài toán { #bai-toan }
 
 Chữ sinh ra theo thời gian thực, từ máy nhận dạng giọng nói hoặc từ người đang gõ, thường có nhiều lỗi cùng lúc: thiếu dấu câu, sai chính tả, số viết bằng chữ. Bài này làm một model sửa tất cả các lỗi đó ngay khi văn bản còn đang được sinh ra.

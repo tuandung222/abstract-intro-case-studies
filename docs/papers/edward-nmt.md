@@ -8,6 +8,9 @@ Introduction của bài này ngắn nhất trong bốn bài (374 từ) nhưng c�
 
 Trang này chỉ nói về abstract và introduction. Bản phân tích cả bài có ở [một repo khác](https://tuandung222.github.io/emnlp-findings-writing-anatomy/).
 
+!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
+    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/edward-nmt.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
+
 ## Hiểu nhanh bài toán { #bai-toan }
 
 *Mixture-of-Experts* (MoE) là kiểu model có nhiều mạng con, gọi là *expert*. Mỗi chữ đi vào chỉ được gửi tới vài expert. Giống một phòng khám có nhiều bác sĩ chuyên khoa: bệnh nhân chỉ gặp một hai người, không gặp tất cả.

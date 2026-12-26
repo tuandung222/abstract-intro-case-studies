@@ -4,11 +4,26 @@ Bạn đã có đề tài, đã chạy thí nghiệm, kết quả tốt. Bây gi
 
 Repo dành cho sinh viên **chưa từng viết paper**. Bạn không cần giỏi AI, chỉ cần đọc được tiếng Anh ở mức cơ bản. Hai từ *abstract* (đoạn tóm tắt ở đầu paper) và *introduction* (phần giới thiệu ngay sau đó) được giải thích lại từ đầu ở [Nhập môn](nhap-mon/paper-la-gi.md).
 
+## Bắt đầu từ bốn paper thật { #bon-paper }
+
+Hãy tưởng tượng bạn vừa chạy xong thí nghiệm của một trong bốn paper dưới đây. Trên bàn chỉ có mấy bảng số, chưa có chữ nào. Bạn sẽ viết gì?
+
+| Trong tay bạn có | Từ kết quả tới bài viết | Đọc kỹ từng câu |
+|---|---|---|
+| hệ thống đổi *one point two dollars* thành *$1.20* ngay khi người ta đang nói. Hơn cách đang dùng, nhưng vẫn kém cách đọc hết câu | [**Tình huống 1**](tinh-huong/streaming-itn.md) | [Streaming ITN](papers/streaming-itn.md)<br><small>Interspeech 2026</small> |
+| model sửa lỗi văn bản trong lúc văn bản còn đang sinh ra. Kết quả rất tốt, nhưng bài trước của bạn đã lấp mất khoảng trống | [**Tình huống 2**](tinh-huong/text-refinement.md) | [Text Refinement](papers/text-refinement.md)<br><small>EACL 2027</small> |
+| model tiếng nói cho tiếng Việt. Tốt nhất tính trung bình, chỉ đứng đầu một trong năm bộ kiểm tra | [**Tình huống 3**](tinh-huong/vip-vl.md) | [ViP-VL](papers/vip-vl.md)<br><small>Interspeech 2026</small> |
+| model dịch cắt được thành bốn cỡ. Có quá nhiều thứ để khoe | [**Tình huống 4**](tinh-huong/edward-nmt.md) | [EDWARD-NMT](papers/edward-nmt.md)<br><small>EMNLP 2026 Findings</small> |
+
+- **Cột giữa** kể một tình huống giả tưởng dựa trên số liệu thật: từ cuốn sổ kết quả, chọn gì, bỏ gì, viết nháp ra sao, và vì sao bản đã đăng đọc thấy dễ. Bắt đầu ở [Từ kết quả tới bài viết](tinh-huong/index.md).
+- **Cột phải** phân tích từng câu đã đăng: nhiệm vụ, từ ngữ, ngữ pháp, mẫu câu để dùng lại.
+
 ## Bạn đang ở đâu { #o-dau }
 
 | Bạn đang | Bắt đầu từ |
 |---|---|
 | chưa từng đọc hay viết paper | [Nhập môn](nhap-mon/paper-la-gi.md), đi theo lộ trình bên dưới |
+| đọc paper thấy hay mà không biết vì sao họ viết được vậy | [Từ kết quả tới bài viết](tinh-huong/index.md), bốn tình huống |
 | đã đọc vài paper, chưa viết bao giờ | [Khung viết](khung-viet.md), rồi [Bài tập](bai-tap.md) với đề tài cho sẵn |
 | **đã có đề tài và kết quả, cần viết bài** | [**Viết bài của bạn**](quy-trinh/index.md), mười một bước |
 | biết cần viết gì nhưng đề tài không giống bài phương pháp thông thường | [Khung theo loại bài](loai-bai/index.md) |
@@ -26,7 +41,7 @@ Repo dành cho sinh viên **chưa từng viết paper**. Bạn không cần gi�
 
 **Chặng 1. Hiểu abstract và introduction gồm những gì.** Đọc ba trang Nhập môn theo thứ tự: [Paper là gì](nhap-mon/paper-la-gi.md), [Lập luận của một paper](nhap-mon/lap-luan.md), [Viết câu và đoạn dễ theo dõi](nhap-mon/viet-cau.md). Trang thứ hai quan trọng nhất.
 
-**Chặng 2. Xem người khác viết.** Đọc kỹ [Streaming ITN](papers/streaming-itn.md), bài có lập luận dễ theo nhất và được giảng chi tiết nhất. Ba bài còn lại có thể đọc sau, xem [bảng bên dưới](#bon-paper).
+**Chặng 2. Xem một paper thật được dựng lên từ kết quả.** Làm [tình huống Streaming ITN](tinh-huong/streaming-itn.md) để thấy cách nghĩ, rồi đọc [trang phân tích từng câu](papers/streaming-itn.md) của chính bài đó để thấy cách viết. Ba bài còn lại có thể đọc sau, xem [bảng ở trên](#bon-paper).
 
 **Chặng 3. Tập viết với đề tài cho sẵn.** Mở [Khung viết](khung-viet.md), làm [Bài tập](bai-tap.md) từ bài 1 tới bài 6. Số liệu đã có, bạn chỉ lo phần viết.
 
@@ -42,18 +57,7 @@ Mỗi bước được làm mẫu trên [một đề tài thật](quy-trinh/de-t
 !!! tip "Đang cần nộp bài gấp?"
     Làm [bước 1](quy-trinh/thong-diep.md) và [bước 4](quy-trinh/ket-qua.md) trước, dù gấp tới đâu. Sau đó chọn [khung theo loại bài](loai-bai/index.md), điền, rồi soát bằng [Sửa bài](quy-trinh/sua-bai.md). Khi thiếu câu chữ thì tra [Mẫu câu và từ vựng](mau-cau.md).
 
-## Bốn paper { #bon-paper }
-
-| Paper | Làm việc gì | Học được gì về cách viết |
-|---|---|---|
-| [Streaming ITN](papers/streaming-itn.md)<br><small>Interspeech 2026</small> | đổi *one point two dollars* thành *$1.20* ngay khi người ta đang nói | đặt hai nhóm phương pháp cạnh nhau, để người đọc thấy còn thiếu gì |
-| [Text Refinement](papers/text-refinement.md)<br><small>EACL 2027</small> | sửa lỗi văn bản trong lúc văn bản còn đang được sinh ra | đặt tên cho bài toán; lấy đặc điểm của bài toán làm lý do cho lời giải |
-| [ViP-VL](papers/vip-vl.md)<br><small>Interspeech 2026</small> | công bố một model tiếng nói cho tiếng Việt | nêu điều còn thiếu trong đúng ba câu |
-| [EDWARD-NMT](papers/edward-nmt.md)<br><small>EMNLP 2026 Findings</small> | model dịch cắt được thành nhiều cỡ | mỗi vấn đề một lời giải, theo đúng thứ tự |
-
-Bốn bài có một số tác giả chung, nên nhiều cách lập luận lặp lại từ bài này sang bài khác. Nhờ vậy bạn dễ thấy cùng một cách viết được dùng cho những bài toán khác nhau.
-
-**Không hiểu kỹ thuật thì sao?** Mỗi trang paper mở đầu bằng mục *Hiểu nhanh bài toán*, giải thích vừa đủ để theo câu văn. Từ nào có gạch chấm bên dưới thì rê chuột vào để xem nghĩa. Danh sách đầy đủ ở trang [Tra thuật ngữ](thuat-ngu.md).
+**Không hiểu kỹ thuật thì sao?** Mỗi trang phân tích mở đầu bằng mục *Hiểu nhanh bài toán*, giải thích vừa đủ để theo câu văn. Từ nào có gạch chấm bên dưới thì rê chuột vào để xem nghĩa. Danh sách đầy đủ ở trang [Tra thuật ngữ](thuat-ngu.md).
 
 ## Cách đọc một trang phân tích { #cach-doc }
 

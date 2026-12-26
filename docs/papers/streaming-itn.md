@@ -4,6 +4,9 @@
 
 Nên đọc bài này trước. Trong bốn bài, đây là bài có lập luận đầy đủ và dễ theo nhất, nên trang này giảng kỹ hơn các trang khác.
 
+!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
+    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/streaming-itn.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
+
 ## Hiểu nhanh bài toán { #bai-toan }
 
 Bạn chỉ cần hiểu đủ để theo được câu văn.

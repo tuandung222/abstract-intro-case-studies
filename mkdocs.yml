@@ -70,10 +70,17 @@ nav:
       - Lập luận của một paper: nhap-mon/lap-luan.md
       - Viết câu và đoạn dễ theo dõi: nhap-mon/viet-cau.md
   - Bốn paper:
-      - Streaming ITN: papers/streaming-itn.md
-      - Text Refinement: papers/text-refinement.md
-      - ViP-VL: papers/vip-vl.md
-      - EDWARD-NMT: papers/edward-nmt.md
+      - Từ kết quả tới bài viết:
+          - Bắt đầu ở đây: tinh-huong/index.md
+          - "Tình huống 1: Streaming ITN": tinh-huong/streaming-itn.md
+          - "Tình huống 2: Text Refinement": tinh-huong/text-refinement.md
+          - "Tình huống 3: ViP-VL": tinh-huong/vip-vl.md
+          - "Tình huống 4: EDWARD-NMT": tinh-huong/edward-nmt.md
+      - Đọc kỹ từng câu:
+          - Streaming ITN: papers/streaming-itn.md
+          - Text Refinement: papers/text-refinement.md
+          - ViP-VL: papers/vip-vl.md
+          - EDWARD-NMT: papers/edward-nmt.md
       - Tổng hợp:
           - Tám đặc điểm chung: dac-diem.md
           - So sánh bốn abstract: so-sanh-abstract.md

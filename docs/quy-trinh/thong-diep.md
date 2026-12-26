@@ -127,4 +127,6 @@ Câu thứ tư hay bị bỏ qua, nhưng nó giúp bạn không nói quá. Title
 
 **Đạt khi:** câu thông điệp có đủ *vì sao có tác dụng*, *được gì*, *mất gì*, và một người ngoài nhóm nói lại được.
 
+Muốn xem việc chọn tin chính trên bốn paper đã đăng, đọc [Từ kết quả tới bài viết](../tinh-huong/index.md#tin-chinh).
+
 Tiếp theo: [bước 2, đọc và gom công trình trước](cong-trinh-truoc.md).

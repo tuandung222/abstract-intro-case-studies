@@ -4,6 +4,9 @@
 
 Bài này khác loại với ba bài kia. Nó **công bố một model** để người khác dùng, thay vì đề xuất một phương pháp cho một bài toán cũ. Loại bài khác thì cách mở đầu và cách nêu khoảng trống cũng khác. Phần nên học nhất là [đoạn 4 của introduction](#i4), nơi khoảng trống được nêu trong đúng ba câu.
 
+!!! tip "Bài này được dựng lên từ kết quả như thế nào?"
+    Trang này phân tích các câu **đã viết**. Trang [tình huống](../tinh-huong/vip-vl.md) đi trước một bước: giả sử bạn chỉ có bảng kết quả, làm sao chọn được điều để nói và viết ra những câu này?
+
 ## Hiểu nhanh bài toán { #bai-toan }
 
 Muốn máy hiểu tiếng nói, người ta thường cho model nghe rất nhiều âm thanh **chưa có ai ghi lời**, để nó tự học các đặc điểm chung của tiếng nói. Sau đó chỉ cần một ít dữ liệu có lời để dạy việc cụ thể. Cách học này gọi là *self-supervised learning* (SSL).
